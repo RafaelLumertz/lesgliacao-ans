@@ -2,6 +2,28 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 29/11/2026
+
+### Novos atos da ANS (1)
+
+- [RN 465/2021](ans/01-resolucoes-normativas/RN-0465-2021-0225.md) — Vigente — Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúde contratados a partir de 1º de janeiro 
+
+### Atos da ANS atualizados (6)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RA 38/2010](ans/14-resolucoes-administrativas/RA-0038-2010.md) — Revogada — Dispõe sobre a avaliação de desempenho dos servidores do quadro efetivo para fins de aprovação no estágio probatório e aquisição de estabilidade, no âmbito da Agência Nacional de Saúde Suplementar – A
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014.md) — Revogada — RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS
+- [RN 428/2017](ans/01-resolucoes-normativas/RN-0428-2017.md) — Revogada — Atualiza o Rol de Procedimentos e Eventos em Saúde, que constitui a referência básica para cobertura assistencial mínima nos planos privados de assistência à saúde, contratados a partir de 1º de janei
+- [RN 460/2020](ans/01-resolucoes-normativas/RN-0460-2020.md) — Revogada — Altera a Resolução Normativa - RN nº 428, de 07 de novembro de 2017, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatóri
+- [RN 453/2020](ans/01-resolucoes-normativas/RN-0453-2020.md) — Revogada — Altera a Resolução Normativa - RN nº 428, de 07 de novembro de 2020, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatóri
+- [RN 457/2020](ans/01-resolucoes-normativas/RN-0457-2020.md) — Revogada — Altera a Resolução Normativa - RN nº 428, de 07 de novembro de 2017, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatóri
+
+### Rol de Procedimentos atualizado
+
+- RN 682/2026 — Anexo I: 1 incluídos, 0 excluídos, 0 alterados; Anexo II: 1 DUTs incluídas, 1 alteradas, 0 excluídas
+- Detalhes: [histórico do Rol](rol-de-procedimentos/historico/README.md)
+
 ## 27/11/2026
 
 ### Novos atos da ANS (1)

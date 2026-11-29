@@ -1,6 +1,6 @@
 # Resoluções Administrativas
 
-90 atos (34 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
+90 atos (33 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
 
 | Ato | DOU | Situação | Ementa |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@
 | [RA 40/2011](RA-0040-2011.md) | 27/01/2011 | Revogada | Estabelece normas, critérios, procedimentos, mecanismos de avaliação e controles necessários à progressão e promoção dos servidores integrantes do cargo efetivo da Agência Nacional de Saúde Suplementar – ANS e altera a R… |
 | [RA 69/2010](RA-0069-2010.md) | 05/02/2020 | Revogada | Dispõe sobre o Programa de Qualificação Institucional da ANS. |
 | [RA 39/2010](RA-0039-2010.md) | 29/11/2010 | Revogada | Estabelece as normas e procedimentos das avaliações de desempenho individual dos contratados temporários, no âmbito da Agência Nacional de Saúde Suplementar - ANS. |
-| [RA 38/2010](RA-0038-2010.md) | 01/10/2010 | Vigente | Dispõe sobre a avaliação de desempenho dos servidores do quadro efetivo para fins de aprovação no estágio probatório e aquisição de estabilidade, no âmbito da Agência Nacional de Saúde Suplementar – ANS; e estabelece a c… |
+| [RA 38/2010](RA-0038-2010.md) | 01/10/2010 | Revogada | Dispõe sobre a avaliação de desempenho dos servidores do quadro efetivo para fins de aprovação no estágio probatório e aquisição de estabilidade, no âmbito da Agência Nacional de Saúde Suplementar – ANS; e estabelece a c… |
 | [RA 37/2010](RA-0037-2010.md) | 01/10/2010 | Revogada | Altera a Resolução Administrativa – RA nº 36, de 28 de junho de 2010; e acrescenta o art.26-A à RA nº 29, de 29 de janeiro de 2009. |
 | [RA 36/2010](RA-0036-2010.md) | 28/06/2010 | Revogada | Estabelece as normas e procedimentos das avaliações de desempenho individual e institucional, para fins de pagamento da Gratificação de Desempenho de Atividade de Regulação - GDAR, Gratificação de Desempenho de Atividade… |
 | [RA 34/2010](RA-0034-2010.md) | 13/04/2010 | Vigente | Estabelece padronização para os procedimentos e processos disciplinares da Corregedoria da Agência Nacional de Saúde Suplementar - ANS. |
