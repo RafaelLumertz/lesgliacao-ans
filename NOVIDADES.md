@@ -2,6 +2,23 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 30/11/2026
+
+### Atos da ANS atualizados (1)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RR 40/2026](ans/06-resolucoes-regimentais/RR-0040-2026.md) — Vigente — Altera o texto principal, o Anexo I, Anexo I-d, Anexo I-e Anexo I-f, e Anexo I-h, todos da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Naciona
+
+### Rol de Procedimentos atualizado
+
+- RN 682/2026 — Anexo I: 1 incluídos, 0 excluídos, 0 alterados; Anexo II: 1 DUTs incluídas, 1 alteradas, 0 excluídas
+- Detalhes: [histórico do Rol](rol-de-procedimentos/historico/README.md)
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente (art. 12: acompanhante em internação)](leis/10-assistencia-coberturas-direitos/lei-8069-1990.md)
+
 ## 29/11/2026
 
 ### Novos atos da ANS (1)

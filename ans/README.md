@@ -9,7 +9,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](04-resolucoes-consu/README.md) | 26 | 8 |
 | [Súmulas Normativas](05-sumulas-normativas/README.md) | 32 | 19 |
-| [Resoluções Regimentais (RR)](06-resolucoes-regimentais/README.md) | 40 | 19 |
+| [Resoluções Regimentais (RR)](06-resolucoes-regimentais/README.md) | 40 | 20 |
 | [Pareceres da PROGE](07-pareceres-proge/README.md) | 19 | 19 |
 | [Entendimentos da DIFIS](08-entendimentos-difis/README.md) | 13 | 12 |
 | [Resoluções Operacionais (RO) — operadoras específicas](09-resolucoes-operacionais/README.md) | 3180 | 3151 |
@@ -19,7 +19,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
 | [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 90 | 33 |
 | [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 1 |
-| **Total** | **4711** | **3763** |
+| **Total** | **4711** | **3764** |
 
 Anexos baixados: **545** arquivos.
 
@@ -29,8 +29,8 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 
 | Ato | Situação | Alterações | Ementa |
 | --- | --- | ---: | --- |
-| [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RN 465/2021](01-resolucoes-normativas/RN-0465-2021.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
+| [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RR 1/2017](06-resolucoes-regimentais/RR-0001-2017.md) | Revogada | 19 | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, e dá outras providências. |
 | [RN 85/2004](01-resolucoes-normativas/RN-0085-2004.md) | Revogada | 13 | Dispõe sobre a concessão de Autorização de funcionamento das Operadoras de Planos de Assistência à Saúde, e dá outras providências. |
 | [IN-DIPRO 23/2009](02-instrucoes-normativas/IN-DIPRO-0023-2009.md) | Revogada | 10 | Dispõe sobre os procedimentos do Registro de Produtos, previstos na Resolução Normativa - RN nº 85, de 7 de dezembro de 2004, e revoga as Instruções Normativas … |
@@ -59,7 +59,7 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 
 Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de operadoras específicas, estão na [pasta própria](09-resolucoes-operacionais/README.md)).
 
-<details><summary><b>Administração e Gestão da ANS</b> (49 atos vigentes)</summary>
+<details><summary><b>Administração e Gestão da ANS</b> (50 atos vigentes)</summary>
 
 - [RA 34/2010](14-resolucoes-administrativas/RA-0034-2010.md) — __ — Estabelece padronização para os procedimentos e processos disciplinares da Corregedoria da Agência Nacional de Saúde Suplementar - ANS.
 - [RA 77/2022](14-resolucoes-administrativas/RA-0077-2022.md) — _Avaliação de Desempenho_ — Estabelece as normas e procedimentos das avaliações de desempenho individual dos contratados temporários, no âmbito da Agência Nacional de S…
@@ -89,6 +89,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RN 482/2022](01-resolucoes-normativas/RN-0482-2022.md) — _Regimento Interno_ — Dispõe sobre o Regimento Interno da Câmara de Saúde Suplementar. Processo nº 33910.028555/2021-45
 - [RR 38/2026](06-resolucoes-regimentais/RR-0038-2026.md) — _Regimento Interno_ — Altera os Anexos I e I-d da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Nacional d…
 - [RR 39/2026](06-resolucoes-regimentais/RR-0039-2026.md) — _Regimento Interno_ — Altera a Resolução Regimental nº 21, de 26 de janeiro de 26 de janeiro de 2022 (Regimento Interno da Agência Nacional de Saúde Suplementar –…
+- [RR 40/2026](06-resolucoes-regimentais/RR-0040-2026.md) — _Regimento Interno_ — Altera o texto principal, o Anexo I, Anexo I-d, Anexo I-e Anexo I-f, e Anexo I-h, todos da Resolução Regimental nº 21, de 26 de janeiro de 2…
 - [RR 21/2022](06-resolucoes-regimentais/RR-0021-2022.md) — _Regimento Interno_ — Dispõe sobre o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS - Processo nº 33910.004161/2021-00
 - [RR-CEANS 1/2021](06-resolucoes-regimentais/RR-CEANS-0001-2021.md) — _Regimento Interno_ — Dispõe sobre o Regimento Interno da Comissão de Ética da ANS – CEANS.
 - [RA 79/2022](14-resolucoes-administrativas/RA-0079-2022.md) — _Remoção de servidores da ANS_ — Dispõe sobre a remoção, com ou sem mudança de Município, dos servidores integrantes do quadro de pessoal da Agência Nacional de Saúde Suplem…
@@ -384,8 +385,8 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RN 550/2022](01-resolucoes-normativas/RN-0550-2022.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 553/2022](01-resolucoes-normativas/RN-0553-2022.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 555/2022](01-resolucoes-normativas/RN-0555-2022.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Dispõe sobre o rito processual de atualização do Rol de Procedimentos e Eventos em Saúde, altera a Resolução Normativa nº 259, de 17 de junh…
-- [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados d…
 - [RN 465/2021](01-resolucoes-normativas/RN-0465-2021.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados d…
+- [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados d…
 - [RN 469/2021](01-resolucoes-normativas/RN-0469-2021.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 473/2021](01-resolucoes-normativas/RN-0473-2021.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 368/2015](01-resolucoes-normativas/RN-0368-2015.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Dispõe sobre o direito de acesso à informação das beneficiárias aos percentuais de cirurgias cesáreas e de partos normais, por operadora, po…

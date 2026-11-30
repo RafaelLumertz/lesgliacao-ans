@@ -2,7 +2,7 @@
 
 Acervo organizado da legislação brasileira que afeta as **operadoras de planos privados de assistência à saúde (OPS)** — regulação, fiscalização, supervisão, tributação, relações de consumo e coberturas: a legislação federal (com o histórico de alterações) e **todos** os atos normativos da **Agência Nacional de Saúde Suplementar (ANS)** — Resoluções Normativas, Instruções Normativas, RDCs, Resoluções CONSU, Súmulas, Resoluções Regimentais, Resoluções Operacionais, pareceres, entendimentos, comunicados, portarias e demais atos — com textos integrais, anexos e histórico normativo.
 
-> Atualizado em 29/11/2026. Os textos são reproduções de fontes oficiais e **não substituem a publicação no Diário Oficial da União**.
+> Atualizado em 30/11/2026. Os textos são reproduções de fontes oficiais e **não substituem a publicação no Diário Oficial da União**.
 
 ## Conteúdo
 
@@ -26,7 +26,7 @@ Acervo organizado da legislação brasileira que afeta as **operadoras de planos
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](ans/03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](ans/04-resolucoes-consu/README.md) | 26 | 8 |
 | [Súmulas Normativas](ans/05-sumulas-normativas/README.md) | 32 | 19 |
-| [Resoluções Regimentais (RR)](ans/06-resolucoes-regimentais/README.md) | 40 | 19 |
+| [Resoluções Regimentais (RR)](ans/06-resolucoes-regimentais/README.md) | 40 | 20 |
 | [Pareceres da PROGE](ans/07-pareceres-proge/README.md) | 19 | 19 |
 | [Entendimentos da DIFIS](ans/08-entendimentos-difis/README.md) | 13 | 12 |
 | [Resoluções Operacionais (RO) — operadoras específicas](ans/09-resolucoes-operacionais/README.md) | 3180 | 3151 |
