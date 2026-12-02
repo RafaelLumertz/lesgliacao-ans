@@ -9,11 +9,11 @@ O **Rol** é a lista de consultas, exames, cirurgias e tratamentos que os planos
 | | |
 | --- | --- |
 | Norma vigente | [RN nº 465/2021](../ans/01-resolucoes-normativas/RN-0465-2021.md) — Vigente |
-| Última alteração dos anexos | [RN 682/2026](../ans/01-resolucoes-normativas/RN-0682-2026.md) (vínculo em 03/11/2026) |
-| Normas que alteraram a RN nº 465/2021 | 88 |
-| Itens no Anexo I | 3402 |
-| Diretrizes de Utilização (DUT) | 177 |
-| Itens por segmentação | OD: 140 · AMB: 1705 · HCO: 3266 · HSO: 3232 · REF: 3297 · PAC: 476 |
+| Última alteração dos anexos | [RN 684/2026](../ans/01-resolucoes-normativas/RN-0684-2026.md) (vínculo em 01/12/2026) |
+| Normas que alteraram a RN nº 465/2021 | 89 |
+| Itens no Anexo I | 3403 |
+| Diretrizes de Utilização (DUT) | 178 |
+| Itens por segmentação | OD: 140 · AMB: 1706 · HCO: 3267 · HSO: 3233 · REF: 3298 · PAC: 477 |
 
 ## Conteúdo
 
@@ -28,6 +28,7 @@ O **Rol** é a lista de consultas, exames, cirurgias e tratamentos que os planos
 
 ## Últimas alterações
 
+- **[RN 684/2026](../ans/01-resolucoes-normativas/RN-0684-2026.md)** (01/12/2026) — Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento "CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR COM IMPLANTE DE STENT DE DRENAGEM POR TÉCNICA MINIMAMENTE…
 - **[RN 682/2026](../ans/01-resolucoes-normativas/RN-0682-2026.md)** (03/11/2026) — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do procedimento b…
 - **[RN 681/2026](../ans/01-resolucoes-normativas/RN-0681-2026.md)** (03/11/2026) — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do procedimento C…
 - **[RN 680/2026](../ans/01-resolucoes-normativas/RN-0680-2026.md)** (01/10/2026) — Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento IMPLANTE DE DISPOSITIVO/SISTEMA INTRAUTERINO (DIU/SIU) HORMONAL - INCLUI O DISPOSITIVO e altera …
@@ -35,7 +36,6 @@ O **Rol** é a lista de consultas, exames, cirurgias e tratamentos que os planos
 - **[RN 678/2026](../ans/01-resolucoes-normativas/RN-0678-2026.md)** (01/09/2026) — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do procedimento a…
 - **[RN 676/2026](../ans/01-resolucoes-normativas/RN-0676-2026.md)** (03/08/2026) — Altera o anexo II da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para a atualização da Diretriz de Utilização - …
 - **[RN 674/2026](../ans/01-resolucoes-normativas/RN-0674-2026.md)** (01/07/2026) — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do medicamento an…
-- **[RN 675/2026](../ans/01-resolucoes-normativas/RN-0675-2026.md)** (01/07/2026) — Altera o anexo II da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para a atualização da Diretriz de Utilização - …
 
 [Ver histórico completo →](historico/README.md)
 

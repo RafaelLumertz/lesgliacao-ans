@@ -1,6 +1,6 @@
 # Diretrizes de Utilização (DUT)
 
-177 diretrizes no Anexo II vigente. As DUTs definem os critérios para que determinados procedimentos do Anexo I sejam de cobertura obrigatória.
+178 diretrizes no Anexo II vigente. As DUTs definem os critérios para que determinados procedimentos do Anexo I sejam de cobertura obrigatória.
 
 | DUT | Título | Alterações desde 2021 |
 | ---: | --- | ---: |
@@ -67,8 +67,8 @@
 | [61](DUT-061.md) | Protrombina, Pesquisa De Mutação |  |
 | [62](DUT-062.md) | Rizotomia Percutânea Com Radiofrequência |  |
 | [63](DUT-063.md) | Succinil Acetona |  |
-| [64](DUT-064.md) | Terapia Antineoplásica Oral Para Tratamento Do Câncer | 34 |
-| [65](DUT-065.md) | Terapia Imunobiológica Endovenosa, Intramuscular Ou Subcutânea | 31 |
+| [64](DUT-064.md) | Terapia Antineoplásica Oral Para Tratamento Do Câncer | 35 |
+| [65](DUT-065.md) | Terapia Imunobiológica Endovenosa, Intramuscular Ou Subcutânea | 32 |
 | [66](DUT-066.md) | Termoterapia Transpupilar A Laser |  |
 | [67](DUT-067.md) | Teste De Inclinação Ortostática (Tilt Test) |  |
 | [68](DUT-068.md) | Teste Ergométrico (Inclui Ecg Basal Convencional) |  |
@@ -152,7 +152,7 @@
 | [146](DUT-146.md) | Pd-L1 – Detecção Por Técnicas Imunoistoquímicas |  |
 | [147](DUT-147.md) | Radioterapia Intra-Operatória Por Elétrons (Ioert) |  |
 | [148](DUT-148.md) | Terapia Por Pressão Negativa |  |
-| [149](DUT-149.md) | Cirurgia Antiglaucomatosa Via Angular Com Implante De Stent De | 2 |
+| [149](DUT-149.md) | Cirurgia Antiglaucomatosa Via Angular Com Implante De Stent De | 3 |
 | [150](DUT-150.md) | Teste Sars-Cov-2 (Coronavírus Covid-19), Teste Rápido Para Detecção | 2 |
 | [151](DUT-151.md) | Elastase Pancreática Fecal (Incluído Pela Rn 536/2022, Em Vigor A Partir De 06/05/2022) | 2 |
 | [152](DUT-152.md) | Teste De Provocação Oral Com Alimentos (Incluído Pela Rn 536/2022, Em Vigor A Partir De 06/05/2022) | 1 |
@@ -161,7 +161,7 @@
 | [155](DUT-155.md) | Radioembolização Hepática (Incluído Pela Rn 542/2022, Em Vigor A Partir De 01/09/2022) | 1 |
 | [156](DUT-156.md) | Brca1 E Brca2, Pesquisa De Mutação Somática (Incluído Pela Rn 542/2022, Em Vigor A Partir De 01/09/2022) | 1 |
 | [157](DUT-157.md) | Teste Para Detecção Do Vírus Monkeypox (Mpxv) Por Biologia | 1 |
-| [158](DUT-158.md) | Terapia Medicamentosa Injetável Ambulatorial (Incluído Pela Rn 546/2022, Em Vigor A Partir De 03/10/2022) | 15 |
+| [158](DUT-158.md) | Terapia Medicamentosa Injetável Ambulatorial (Incluído Pela Rn 546/2022, Em Vigor A Partir De 03/10/2022) | 16 |
 | [159](DUT-159.md) | Terapia Avançada Para O Tratamento Da Atrofia Muscular Espinhal | 1 |
 | [160](DUT-160.md) | Teste De Deficiência De Recombinação Homóloga, Hrd (Incluído Pela Rn 577/2023, Em Vigor A Partir De 09/05/2023) | 1 |
 | [161](DUT-161.md) | Terapia Com Alfagalsidase Para Doença De Fabry Clássica (Incluído Pela Rn 581/2023, Em Vigor A Partir De 12/07/2023) Terapia Para Doença De Fabry Clássica | 5 |
@@ -181,3 +181,4 @@
 | [175](DUT-175.md) | Implante De Dispositivo/Sistema Intrauterino (Diu/Siu) Hormonal - | 1 |
 | [176](DUT-176.md) | Colangioscopia Peroral Com Litotripsia A Laser Ou Eletro-Hidráulica | 2 |
 | [177](DUT-177.md) | Broncoscopia Com Criobiópsia Transbrônquica (Incluído Pela Rn 682/2026, Em Vigor A Partir De 03/11/2026) | 1 |
+| [178](DUT-178.md) | Painel De Sequenciamento De Nova Geração (Ngs) Para Câncer De | 1 |

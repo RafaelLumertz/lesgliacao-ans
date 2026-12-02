@@ -4,7 +4,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 
 | Categoria | Atos | Vigentes |
 | --- | ---: | ---: |
-| [Resoluções Normativas (RN)](01-resolucoes-normativas/README.md) | 702 | 265 |
+| [Resoluções Normativas (RN)](01-resolucoes-normativas/README.md) | 702 | 266 |
 | [Instruções Normativas (IN)](02-instrucoes-normativas/README.md) | 272 | 42 |
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](04-resolucoes-consu/README.md) | 26 | 8 |
@@ -19,7 +19,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
 | [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 90 | 33 |
 | [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 1 |
-| **Total** | **4711** | **3764** |
+| **Total** | **4711** | **3765** |
 
 Anexos baixados: **545** arquivos.
 
@@ -29,7 +29,7 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 
 | Ato | Situação | Alterações | Ementa |
 | --- | --- | ---: | --- |
-| [RN 465/2021](01-resolucoes-normativas/RN-0465-2021.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
+| [RN 465/2021](01-resolucoes-normativas/RN-0465-2021.md) | Vigente | 89 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RR 1/2017](06-resolucoes-regimentais/RR-0001-2017.md) | Revogada | 19 | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, e dá outras providências. |
 | [RN 85/2004](01-resolucoes-normativas/RN-0085-2004.md) | Revogada | 13 | Dispõe sobre a concessão de Autorização de funcionamento das Operadoras de Planos de Assistência à Saúde, e dá outras providências. |
@@ -298,7 +298,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 
 </details>
 
-<details><summary><b>Plano de saúde - Cobertura</b> (108 atos vigentes)</summary>
+<details><summary><b>Plano de saúde - Cobertura</b> (109 atos vigentes)</summary>
 
 - [RN 661/2026](01-resolucoes-normativas/RN-0661-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 662/2026](01-resolucoes-normativas/RN-0662-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera o anexo II da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde…
@@ -318,6 +318,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RN 680/2026](01-resolucoes-normativas/RN-0680-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento IMPLANTE DE DISP…
 - [RN 681/2026](01-resolucoes-normativas/RN-0681-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 682/2026](01-resolucoes-normativas/RN-0682-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
+- [RN 684/2026](01-resolucoes-normativas/RN-0684-2026.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento "CIRURGIA ANTIGL…
 - [RN 627/2025](01-resolucoes-normativas/RN-0627-2025.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 628/2025](01-resolucoes-normativas/RN-0628-2025.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…
 - [RN 629/2025](01-resolucoes-normativas/RN-0629-2025.md) — _Cobertura Assistencial - Rol de Procedimentos_ — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito d…

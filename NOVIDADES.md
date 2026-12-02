@@ -2,6 +2,19 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 02/12/2026
+
+### Atos da ANS atualizados (1)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RN 684/2026](ans/01-resolucoes-normativas/RN-0684-2026.md) — Vigente — Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento "CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR COM IMPLANTE DE STENT DE DRENAGEM POR
+
+### Rol de Procedimentos atualizado
+
+- RN 684/2026 — Anexo I: 3 incluídos, 2 excluídos, 0 alterados; Anexo II: 1 DUTs incluídas, 4 alteradas, 0 excluídas
+- Detalhes: [histórico do Rol](rol-de-procedimentos/historico/README.md)
+
 ## 30/11/2026
 
 ### Atos da ANS atualizados (1)

@@ -4,15 +4,29 @@ Cada bloco corresponde a uma norma que gerou nova versão dos anexos da RN nº 4
 
 Veja também: [normas anteriores sobre o Rol (1998–2021)](normas-anteriores.md).
 
+## [RN 684/2026](../../ans/01-resolucoes-normativas/RN-0684-2026.md) — vínculo em 01/12/2026
+
+_Altera o Anexo I da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar a descrição do procedimento "CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR COM IMPLANTE DE STENT DE DRENAGEM POR TÉCNICA MINIMAMENTE INVASIVA (COM DIRETRIZ DE UTILIZAÇÃO)" e altera o Anexo II da Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, para atualizar as Diretrizes de Utilização - DUT nº 65 e_
+
+**Anexo I — Lista de procedimentos e eventos** — versão anterior: [ANEXO I - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/1-ANEXO%20I%20-%20Alterado%20pela%20RN%20682.pdf) → nova: [ANEXO I - Rol de Procedimentos - Alterado pela RN 684.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/ANEXO%20I%20-%20Rol%20de%20Procedimentos%20-%20Alterado%20pela%20RN%20684.pdf)
+
+- Incluídos (3): BRONCOSCOPIA COM CRIOBIÓPSIA TRANSBRÔNQUICA (COM DIRETRIZ DE UTILIZAÇÃO); CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR POR TÉCNICA MINIMAMENTE INVASIVA (COM DIRETRIZ DE UTILIZAÇÃO); PAINEL DE SEQUENCIAMENTO DE NOVA GERAÇÃO (NGS) PARA CANCÊR DE PUMÃO (COM DIRETRIZ DE UTILIZAÇÃO)
+- Excluídos (2): BRONCOSCOPIA COM CRIOBIÓPSIA TRANSBRÔNQUICA; CIRURGIA ANTIGLAUCOMATOSA VIA ANGULAR COM IMPLANTE DE STENT DE DRENAGEM POR TÉCNICA MINIMAMENTE INVASIVA (COM DIRETRIZ DE UTILIZAÇÃO)
+
+**Anexo II — Diretrizes de Utilização (DUT)** — versão anterior: [ANEXO II - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/2-ANEXO%20II%20-%20Alterado%20pela%20RN%20682.pdf) → nova: [ANEXO II - Diretrizes de Utilização DUT - Alterado pela RN 684.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/ANEXO%20II%20-%20Diretrizes%20de%20Utilização%20DUT%20-%20Alterado%20pela%20RN%20684.pdf)
+
+- DUTs incluídas (1): [178](../diretrizes-de-utilizacao/DUT-178.md) Painel De Sequenciamento De Nova Geração (Ngs) Para Câncer De
+- DUTs alteradas (4): [64](../diretrizes-de-utilizacao/DUT-064.md) Terapia Antineoplásica Oral Para Tratamento Do Câncer; [65](../diretrizes-de-utilizacao/DUT-065.md) Terapia Imunobiológica Endovenosa, Intramuscular Ou Subcutânea; [149](../diretrizes-de-utilizacao/DUT-149.md) Cirurgia Antiglaucomatosa Via Angular Com Implante De Stent De; [158](../diretrizes-de-utilizacao/DUT-158.md) Terapia Medicamentosa Injetável Ambulatorial (Incluído Pela Rn 546/2022, Em Vigor A Partir De 03/10/2022)
+
 ## [RN 682/2026](../../ans/01-resolucoes-normativas/RN-0682-2026.md) — vínculo em 03/11/2026
 
 _Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatória do procedimento broncoscopia com criobiópsia transbrônquica para pacientes com suspeita de doença pulmonar intersticial, em cumprimento ao disposto nos parágrafos 4º, 7º e 8º do art. 10, da Lei nº _
 
-**Anexo I — Lista de procedimentos e eventos** — versão anterior: [ANEXO I - Alterado pela RN 681.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/1-ANEXO%20I%20-%20Alterado%20pela%20RN%20681.pdf) → nova: [ANEXO I - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/ANEXO%20I%20-%20Alterado%20pela%20RN%20682.pdf)
+**Anexo I — Lista de procedimentos e eventos** — versão anterior: [ANEXO I - Alterado pela RN 681.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/1-ANEXO%20I%20-%20Alterado%20pela%20RN%20681.pdf) → nova: [ANEXO I - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/1-ANEXO%20I%20-%20Alterado%20pela%20RN%20682.pdf)
 
 - Incluídos (1): BRONCOSCOPIA COM CRIOBIÓPSIA TRANSBRÔNQUICA
 
-**Anexo II — Diretrizes de Utilização (DUT)** — versão anterior: [ANEXO II - Alterado pela RN 681.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/2-ANEXO%20II%20-%20Alterado%20pela%20RN%20681.pdf) → nova: [ANEXO II - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/ANEXO%20II%20-%20Alterado%20pela%20RN%20682.pdf)
+**Anexo II — Diretrizes de Utilização (DUT)** — versão anterior: [ANEXO II - Alterado pela RN 681.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/2-ANEXO%20II%20-%20Alterado%20pela%20RN%20681.pdf) → nova: [ANEXO II - Alterado pela RN 682.pdf](../../ans/01-resolucoes-normativas/anexos/RN-0465-2021/versoes-anteriores/2-ANEXO%20II%20-%20Alterado%20pela%20RN%20682.pdf)
 
 - DUTs incluídas (1): [177](../diretrizes-de-utilizacao/DUT-177.md) Broncoscopia Com Criobiópsia Transbrônquica (Incluído Pela Rn 682/2026, Em Vigor A Partir De 03/11/2026)
 - DUTs alteradas (1): [176](../diretrizes-de-utilizacao/DUT-176.md) Colangioscopia Peroral Com Litotripsia A Laser Ou Eletro-Hidráulica

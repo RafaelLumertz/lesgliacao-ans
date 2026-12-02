@@ -1,6 +1,6 @@
 # Procedimentos Diagnósticos E Terapêuticos
 
-[← Capítulos](README.md) · 1402 itens
+[← Capítulos](README.md) · 1403 itens
 
 
 ## Eletrofisiológicos / Mecânicos E Funcionais
@@ -106,7 +106,7 @@
 | ARITENOIDECTOMIA MICROCIRÚRGICA ENDOSCÓPICA |  |  | ✔ | ✔ | ✔ |  |  |  |
 | BIÓPSIAS POR LAPAROSCOPIA |  |  | ✔ | ✔ | ✔ |  |  |  |
 | BRONCOSCOPIA COM BIÓPSIA TRANSBRÔNQUICA COM ACOMPANHAMENTO RADIOSCÓPICO |  |  | ✔ | ✔ | ✔ | ✔ |  |  |
-| BRONCOSCOPIA COM CRIOBIÓPSIA TRANSBRÔNQUICA |  |  | ✔ | ✔ | ✔ | ✔ | [177](../diretrizes-de-utilizacao/DUT-177.md) | 682/2026 |
+| BRONCOSCOPIA COM CRIOBIÓPSIA TRANSBRÔNQUICA (COM DIRETRIZ DE UTILIZAÇÃO) |  |  | ✔ | ✔ | ✔ | ✔ | [177](../diretrizes-de-utilizacao/DUT-177.md) | 682/2026 03/11/2026 |
 | BRONCOSCOPIA COM OU SEM BIÓPSIA, ASPIRADO, ESCOVADO, LAVADO BRONCOALVEOLAR, PUNÇÃO, CATETER PROTEGIDO E CURETA |  | ✔ | ✔ | ✔ | ✔ |  |  |  |
 | CECOSTOMIA |  |  | ✔ | ✔ | ✔ |  |  |  |
 | CISTOSCOPIA E/OU URETROSCOPIA |  | ✔ | ✔ | ✔ | ✔ |  |  |  |
@@ -1023,6 +1023,7 @@
 | K-RAS (COM DIRETRIZ DE UTILIZAÇÃO) |  | ✔ | ✔ | ✔ | ✔ | ✔ | [50](../diretrizes-de-utilizacao/DUT-050.md) |  |
 | N-RAS (COM DIRETRIZ DE UTILIZAÇÃO) |  | ✔ | ✔ | ✔ | ✔ | ✔ | [57](../diretrizes-de-utilizacao/DUT-057.md) |  |
 | NTRK – PESQUISA DE MUTAÇÃO (COM DIRETRIZ DE UTILIZAÇÃO) |  | ✔ | ✔ | ✔ | ✔ | ✔ | [172](../diretrizes-de-utilizacao/DUT-172.md) | 652/2025 01/12/2025 |
+| PAINEL DE SEQUENCIAMENTO DE NOVA GERAÇÃO (NGS) PARA CANCÊR DE PUMÃO (COM DIRETRIZ DE UTILIZAÇÃO) |  | ✔ | ✔ | ✔ | ✔ | ✔ | [178](../diretrizes-de-utilizacao/DUT-178.md) | 683/2026 01/02/2027 |
 | PROTROMBINA, PESQUISA DE MUTAÇÃO (COM DIRETRIZ DE UTILIZAÇÃO) |  | ✔ | ✔ | ✔ | ✔ | ✔ | [61](../diretrizes-de-utilizacao/DUT-061.md) |  |
 | REARRANJO GÊNICO CÉLULAS B POR PCR |  | ✔ | ✔ | ✔ | ✔ | ✔ |  |  |
 | REARRANJO GÊNICO CÉLULAS T POR PCR |  | ✔ | ✔ | ✔ | ✔ | ✔ |  |  |
