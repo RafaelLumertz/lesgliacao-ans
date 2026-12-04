@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 04/12/2026
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)](leis/00-constituicao/constituicao-federal-1988.md)
+
 ## 02/12/2026
 
 ### Atos da ANS atualizados (1)

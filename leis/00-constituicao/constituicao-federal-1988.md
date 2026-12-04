@@ -2,7 +2,7 @@
 titulo: "Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)"
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 orgao: Presidência da República — Portal da Legislação (Planalto)
-coletado_em: 2026-11-24
+coletado_em: 2026-12-04
 ---
 
 > **Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)**  
@@ -208,6 +208,22 @@ d) prestação social alternativa;
 
 e) suspensão ou interdição de direitos;
 
+XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre:     [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado;  [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade;  [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária;   [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+d) a imposição de medidas cautelares de natureza patrimonial;   [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica;  [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes;   [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares;  [(Incluída pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
 XLVII - não haverá penas:
 
 a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;
@@ -295,6 +311,10 @@ LXXVII - são gratuitas as ações de  *"habeas-corpus"*  e  *"habeas-data",*  e
 LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação.  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art1)   [(Vide ADIN 3392)](http://portal.stf.jus.br/processos/detalhe.asp?incidente=2267506)
 
 LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados   pessoais, inclusive nos meios digitais.  [(Incluído pela Emenda Constitucional nº 115, de 2022)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc115.htm#art1)
+
+LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei;  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito.  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
 
@@ -593,6 +613,8 @@ II - incapacidade civil absoluta;
 
 III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;
 
+III-A - prisão provisória, durante o período de recolhimento;     [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
 IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;
 
 V - improbidade administrativa, nos termos do art. 37, § 4º.
@@ -841,7 +863,9 @@ XX - sistemas de consórcios e sorteios;
 
 XXI - normas gerais de organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos corpos de bombeiros militares;  [(Redação dada pela Emenda Constitucional nº 103, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc103.htm#art1)
 
-XXII - competência da polícia federal e das polícias rodoviária e ferroviária federais;
+~~XXII - competência da polícia federal e das polícias rodoviária e ferroviária federais;~~
+
+XXII - competência da polícia federal e da polícia rodoviária federal; [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 XXIII - seguridade social;
 
@@ -860,6 +884,8 @@ XXVIII - defesa territorial, defesa aeroespacial, defesa marítima, defesa civil
 XXIX - propaganda comercial.
 
 XXX - proteção e tratamento de dados pessoais.  [(Incluído pela Emenda Constitucional nº 115, de 2022)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc115.htm#art3)
+
+XXXI - normas gerais da atividade de inteligência.  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 Parágrafo único. Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.
 
@@ -890,6 +916,12 @@ X - combater as causas da pobreza e os fatores de marginalização, promovendo a
 XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seus territórios;
 
 XII - estabelecer e implantar política de educação para a segurança do trânsito.
+
+XIII - prover os meios necessários à manutenção da segurança pública e da defesa social;   [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+XIV - instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados de caráter permanente e consultivo;   [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+XV - estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos de segurança pública.   [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 ~~Parágrafo único. Lei complementar fixará normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional.~~
 
@@ -930,6 +962,14 @@ XIV - proteção e integração social das pessoas portadoras de deficiência;
 XV - proteção à infância e à juventude;
 
 XVI - organização, garantias, direitos e deveres das polícias civis.
+
+XVII - segurança pública e defesa social; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+XVIII - forças-tarefa intergovernamentais e interinstitucionais; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+XIX - organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+XX - organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.  [(Vide Lei nº 13.874, de 2019)](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Lei/L13874.htm#art1)
 
@@ -1495,9 +1535,9 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 § 6º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. [(Redação dada pela Emenda Constitucional nº 103, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc103.htm#art1)
 
-~~§ 7º - Lei disporá sobre a concessão do benefício da pensão por morte, que será igual ao valor dos proventos do servidor falecido ou ao valor dos proventos a que teria direito o servidor em atividade na data de seu falecimento, observado o disposto no § 3º  [(Incluído pela Emenda Constitucional nº 20, de 15/12/98)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc20.htm#art1)§ 7º Lei disporá sobre a concessão do benefício de pensão por morte, que será igual:  [(Redação dada pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)I - ao valor da totalidade dos proventos do servidor falecido, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, acrescido de setenta por cento da parcela excedente a este limite, caso aposentado à data do óbito; ou  [(Incluído pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)    [(Vide ADIN 3133)](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADI&documento=&s1=3133&processo=3133)II - ao valor da totalidade da remuneração do servidor no cargo efetivo em que se deu o falecimento, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, acrescido de setenta por cento da parcela excedente a este limite, caso em atividade na data do óbito.  [(Incluído pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)    [(Vide ADIN 3133)](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADI&documento=&s1=3133&processo=3133)~~
+~~§ 7º - Lei disporá sobre a concessão do benefício da pensão por morte, que será igual ao valor dos proventos do servidor falecido ou ao valor dos proventos a que teria direito o servidor em atividade na data de seu falecimento, observado o disposto no § 3º  [(Incluído pela Emenda Constitucional nº 20, de 15/12/98)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc20.htm#art1)§ 7º Lei disporá sobre a concessão do benefício de pensão por morte, que será igual:  [(Redação dada pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)I - ao valor da totalidade dos proventos do servidor falecido, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, acrescido de setenta por cento da parcela excedente a este limite, caso aposentado à data do óbito; ou  [(Incluído pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)    [(Vide ADIN 3133)](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADI&documento=&s1=3133&processo=3133)II - ao valor da totalidade da remuneração do servidor no cargo efetivo em que se deu o falecimento, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, acrescido de setenta por cento da parcela excedente a este limite, caso em atividade na data do óbito.  [(Incluído pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)    [(Vide ADIN 3133)](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADI&documento=&s1=3133&processo=3133)§ 7º Observado o disposto no § 2º do art. 201, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei do respectivo ente federativo, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função. [(Redação dada pela Emenda Constitucional nº 103, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc103.htm#art1)~~
 
-§ 7º Observado o disposto no § 2º do art. 201, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei do respectivo ente federativo, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função. [(Redação dada pela Emenda Constitucional nº 103, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc103.htm#art1)
+§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela. [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 ~~§ 8º Observado o disposto no art. 37, XI, os proventos de aposentadoria e as pensões serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos aposentados e aos pensionistas quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, na forma da lei.  [(Incluído pela Emenda Constitucional nº 20, de 15/12/98)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc20.htm#art1)~~
 
@@ -1727,6 +1767,8 @@ IV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de
 
 V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
 
+V-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
 VI - mudar temporariamente sua sede;
 
 ~~VII - fixar idêntica remuneração para os Deputados Federais e os Senadores, em cada legislatura, para a subseqüente, observado o que dispõem os arts. 150, II, 153, III, e 153, § 2º, I.~~
@@ -1740,6 +1782,8 @@ VIII - fixar os subsídios do Presidente e do Vice-Presidente da República e do
 IX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;
 
 X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;
+
+X-A - fiscalizar e controlar a atividade de inteligência;  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 XI - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;
 
@@ -2391,6 +2435,8 @@ XXVII - exercer outras atribuições previstas nesta Constituição.
 
 XXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. [(Incluído pela Emenda Constitucional nº 109, de 2021)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc109.htm#art1)
 
+XXIX - fixar a Política Nacional de Inteligência.   [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
 Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
 Seção III
@@ -3003,7 +3049,9 @@ XIII - dois cidadãos, de notável saber jurídico e reputação ilibada, indica
 
 § 4º Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura:  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
 
-I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
+~~I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)~~
+
+I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 II - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
 
@@ -3559,7 +3607,9 @@ VI dois cidadãos de notável saber jurídico e reputação ilibada, indicados u
 
 § 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe:  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
 
-I zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
+~~I zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)~~
+
+I - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas;  [(Incluído pela Emenda Constitucional nº 45, de 2004)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc45.htm#art2)
 
@@ -3781,13 +3831,23 @@ CAPÍTULO III
 
 DA SEGURANÇA PÚBLICA
 
-Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:
+Seção I
+
+[(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+Disposições Gerais
+
+~~Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:~~
+
+Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 I - polícia federal;
 
 II - polícia rodoviária federal;
 
-III - polícia ferroviária federal;
+~~III - polícia ferroviária federal;~~[(Revogado pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art5)
+
+III - (revogado); [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 IV - polícias civis;
 
@@ -3795,11 +3855,19 @@ V - polícias militares e corpos de bombeiros militares.
 
 VI - polícias penais federal, estaduais e distrital. [(Redação dada pela Emenda Constitucional nº 104, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc104.htm#art3)
 
+VII - polícias municipais. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
 ~~§ 1º - A polícia federal, instituída por lei como órgão permanente, estruturado em carreira, destina-se a:~~
 
 § 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a:  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)
 
-I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;
+~~I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;~~
+
+I - apurar infrações penais: [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 II - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;
 
@@ -3809,27 +3877,59 @@ III - exercer as funções de polícia marítima, aeroportuária e de fronteiras
 
 IV - exercer, com exclusividade, as funções de polícia judiciária da União.
 
-~~§ 2º - A polícia rodoviária federal, órgão permanente, estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.~~
+~~§ 2º - A polícia rodoviária federal, órgão permanente, estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)~~
 
-§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)
+§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.  [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para:  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 ~~§ 3º A polícia ferroviária federal, órgão permanente, estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais~~.
 
-§ 3º A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais.  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)
+~~§ 3º A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais.  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)~~[(Revogado pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art5)
+
+§ 3º (Revogado). [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 § 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
 § 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.
 
-§ 5º-A. Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. [(Redação dada pela Emenda Constitucional nº 104, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc104.htm#art3)
+~~§ 5º-A. Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. [(Redação dada pela Emenda Constitucional nº 104, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc104.htm#art3)~~
 
-~~§ 6º As polícias militares e corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, aos Governadores dos Estados, do Distrito Federal e dos Territórios.~~
+§ 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
-§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. [(Redação dada pela Emenda Constitucional nº 104, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc104.htm#art3)
+§ 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+~~§ 6º As polícias militares e corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, aos Governadores dos Estados, do Distrito Federal e dos Territórios.§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. [(Redação dada pela Emenda Constitucional nº 104, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc104.htm#art3)~~
+
+§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 § 7º A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. [(Vide Lei nº 13.675, de 2018)](https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Lei/L13675.htm)  [Vigência](https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Lei/L13675.htm#art50)
 
 § 8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. [(Vide Lei nº 13.022, de 2014)](https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2014/Lei/L13022.htm#art1)
+
+§ 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte:  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - para a criação da polícia municipal, são elegíveis os Municípios que: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+c) realizem a formação de acordo com os parâmetros nacionais básicos; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 8º-B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 § 9º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39.  [(Incluído pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art19)
 
@@ -3838,6 +3938,84 @@ IV - exercer, com exclusividade, as funções de polícia judiciária da União.
 I - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e  [(Incluído pela Emenda Constitucional nº 82, de 2014)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc82.htm)
 
 II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.  [(Incluído pela Emenda Constitucional nº 82, de 2014)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc82.htm)
+
+§ 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+Seção II
+
+[(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+Do Sistema Único de Segurança Pública
+
+Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes:  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - interoperabilidade de sistemas; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - compartilhamento de informações; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 1º Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação.  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 2º A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - as diretrizes de planejamento pactuado e de atuação descentralizada; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - o registro simplificado de infrações de menor potencial ofensivo; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - as regras para aquisição de material de natureza militar; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+IV - o regime jurídico especial para: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 3º A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 4º É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública.  [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+§ 5º Os órgãos de segurança pública, previstos nos [incisos I a VI do caput do art. 144 desta Constituição](#art144i), devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+Seção III
+
+[(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+Do Sistema de Políticas Penais
+
+Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no [§ 5º-A do art. 144 desta Constituição](#art144§5a): [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+I - alocar e transferir presos por critérios técnicos e legais; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+III - executar o regime disciplinar interno e aplicar sanções administrativas; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+IV - organizar visitas e o atendimento jurídico e escolar; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
+
+V - operar tecnologias de segurança. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art1)
 
 **TÍTULO VI**
 
@@ -7121,7 +7299,9 @@ Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de
 
 § 5º A desvinculação de que trata o**caput**deste artigo não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios.    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art2)
 
-§ 6º A desvinculação de que trata o**caput**deste artigo não se aplica às receitas destinadas ao fundo criado pelo [art. 47 da Lei nº 12.351, de 22 de dezembro de 2010](https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2010/Lei/L12351.htm#art47), e aos recursos a que se refere o [art. 2º da Lei nº 12.858, de 9 de setembro de 2013](https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12858.htm#art2).    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art2)
+~~§ 6º A desvinculação de que trata o**caput**deste artigo não se aplica às receitas destinadas ao fundo criado pelo [art. 47 da Lei nº 12.351, de 22 de dezembro de 2010](https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2010/Lei/L12351.htm#art47), e aos recursos a que se refere o [art. 2º da Lei nº 12.858, de 9 de setembro de 2013](https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12858.htm#art2).    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art2)~~
+
+§ 6º A desvinculação de que trata o caput deste artigo não se aplica às receitas destinadas ao fundo criado pelo [art. 47 da Lei nº 12.351, de 22 de dezembro de 2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm#art47), aos recursos a que se refere o [art. 2º da Lei nº 12.858, de 9 de setembro de 2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12858.htm#art2), e às receitas destinadas aos fundos a que se refere o [§ 11 do art. 144 da Constituição Federal](#art144§11). [(Redação dada pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
 
 ~~Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2023, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas, já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes.  [(Incluído dada pela Emenda constitucional nº 93, de 2016)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc93.htm#art2)   [Produção de efeitos](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc93.htm#art3)~~
 
@@ -8012,6 +8192,20 @@ Parágrafo único. As receitas das contribuições mantidas nos termos deste art
 Art. 137. Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 Art. 138. Até 2032, qualquer criação, alteração ou prorrogação de vinculação legal ou constitucional de receitas a despesas, inclusive na hipótese de aplicação mínima de montante de recursos, não poderá resultar em crescimento anual da respectiva despesa primária superior à variação do limite de despesas primárias, na forma prevista na lei complementar de que trata o [art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc126.htm#art6).    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art2)
+
+Art. 139. É vedada: [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+I - a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o [§ 11 do art. 144 da Constituição Federal](#art144§11) e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a [Lei Complementar nº 89, de 18 de fevereiro de 1997](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp89.htm), exceto quando houver frustração na arrecadação das receitas correspondentes; [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+II - a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste caput em reservas de contingência de natureza primária ou financeira; e [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+III - a transposição dos recursos dos fundos a que se refere o inciso I deste caput, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo, ficando o saldo creditado à conta do próprio fundo ao final do exercício. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+Art. 140. Em cada exercício, o montante equivalente a 10% (dez por cento) do superávit financeiro do Fundo Social, de que trata a [Lei nº 12.351, de 22 de dezembro de 2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm), apurado até 31 de dezembro do exercício anterior, será destinado aos fundos de que trata o [§ 11 do art. 144 da Constituição Federal](#art144§11) na modalidade não reembolsável. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+§ 1º Aplica-se ao montante de que trata o caput deste artigo a transferência obrigatória prevista no [§ 12 do art. 144 da Constituição Federal.](#art144§12) [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
+
+§ 2º O disposto no caput deste artigo entrará em vigor à proporção de 1/3 (um terço) ao ano, a partir do exercício de 2027, atingindo sua integralidade no exercício de 2029. [(Incluído pela Emenda Constitucional nº 142, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm#art4)
 
 Brasília, 5 de outubro de 1988.
 
