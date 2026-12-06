@@ -114,7 +114,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 
 </details>
 
-<details><summary><b>Agência Nacional de Saúde Suplementar</b> (21 atos vigentes)</summary>
+<details><summary><b>Agência Nacional de Saúde Suplementar</b> (22 atos vigentes)</summary>
 
 - [CONSU 2/2002](04-resolucoes-consu/CONSU-0002-2002.md) — __ — Aprova o Contrato de Gestão a ser celebrado entre o Ministério da Saúde e a Agência Nacional de Saúde Suplementar – ANS .
 - [CONSU 2/2000](04-resolucoes-consu/CONSU-0002-2000.md) — __ — Aprova o Contrato de Gestão a ser celebrado entre o Ministério da Saúde e a ANS.
@@ -136,6 +136,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RN 139/2006](01-resolucoes-normativas/RN-0139-2006.md) — _Qualidade na Saúde Suplementar_ — Institui o Programa de Qualificação da Saúde Suplementar.
 - [CONSU 1/1998](04-resolucoes-consu/CONSU-0001-1998.md) — _Regimento Interno_ — Regimento Interno do CONSU.
 - [RDC 95/2002](03-resolucoes-diretoria-colegiada/RDC-0095-2002.md) — _Regimento Interno_ — Altera o Regimento Interno da ANS.
+- [RN 198/2009](01-resolucoes-normativas/RN-0198-2009.md) — _Regimento Interno_ — Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS.
 - [RN 77/2004](01-resolucoes-normativas/RN-0077-2004.md) — _Regimento Interno_ — Define o Diretor responsável pela Diretoria de Gestão
 
 </details>

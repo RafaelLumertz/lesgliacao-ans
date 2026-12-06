@@ -354,12 +354,12 @@
 | [RN 100/2014](RN-0100-2014-anexo-IV.md) | 06/06/2005 | Vigente | RN Nº 100 - ANEXO IV - CONDIÇÕES GERAIS PARA A CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS OPERADORAS COM REGISTRO PROVISÓRIO |
 | [RN 100/2014](RN-0100-2014-anexo-III.md) | 06/06/2005 | Vigente | RN Nº 100 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 100/2014](RN-0100-2014-anexo-I.md) | 03/06/2005 | Vigente | RN Nº 100 - ANEXO I - CONDIÇÕES GERAIS PARA CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS PESSOAS JURÍDICAS PRETENDENTES |
+| [RN 85/2014](RN-0085-2014-anexo-I.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 85/2014](RN-0085-2014.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 85/2014](RN-0085-2014-anexo-V.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS |
 | [RN 85/2014](RN-0085-2014-anexo-II.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO II – DO REGISTRO DE PRODUTO |
 | [RN 85/2014](RN-0085-2014-anexo-IV.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO IV - CONDIÇÕES GERAIS PARA A CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS OPERADORAS COM REGISTRO PROVISÓRIO |
 | [RN 85/2014](RN-0085-2014-anexo-III.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
-| [RN 85/2014](RN-0085-2014-anexo-I.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO I - CONDIÇÕES GERAIS PARA CONCESSÃO DA AUTORIZAÇÃO DE UNCIONAMENTO ÀS PESSOAS JURÍDICAS PRETENDENTES |
 | [RN 344/2013](RN-0344-2013.md) | 23/12/2013 | Revogada | Altera a Resolução Normativa – RN nº 290, de 27 de fevereiro de 2012, que dispõe sobre o Plano de Contas Padrão da ANS para as operadoras de planos de assistência à saúde. |
 | [RN 343/2013](RN-0343-2013.md) | 19/12/2013 | Revogada | Regulamenta a forma de processamento das demandas de reclamação; o procedimento de Notificação de Intermediação Preliminar - NIP; altera a Resolução Normativa - RN nº 48, de 19 de setembro de 2003; e revoga a RN nº 226, … |
 | [RN 342/2013](RN-0342-2013.md) | 06/12/2013 | Revogada | Altera o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, instituído pela Resolução Normativa - RN nº 197, de 16 de julho de 2009, e a RN nº 198, de 16 de julho de 2009, que define o quadro de cargos com… |
@@ -508,7 +508,7 @@
 | [RN 201/2009](RN-0201-2009.md) | 17/08/2009 | Vigente | Altera o artigo 1º da Resolução Normativa - RN nº 194, de 9 de julho de 2009, e dá outras providências. |
 | [RN 200/2009](RN-0200-2009.md) | 17/08/2009 | Revogada | Altera as Resoluções Normativas nos 195, de 14 de julho de 2009 e 162, de 17 de outubro de 2007. |
 | [RN 199/2009](RN-0199-2009.md) | 10/08/2009 | Revogada | Dispõe sobre o plano de recuperação e revoga a Resolução da Diretoria Colegiada – RDC nº 22, de 30 de maio de 2000. |
-| [RN 198/2009](RN-0198-2009.md) | 17/07/2009 | Revogada | Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS. |
+| [RN 198/2009](RN-0198-2009.md) | 17/07/2009 | Vigente | Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS. |
 | [RN 197/2009](RN-0197-2009.md) | 17/07/2009 | Revogada | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências. |
 | [RN 196/2009](RN-0196-2009.md) | 15/07/2009 | Revogada | Dispõe sobre a Administradora de Benefícios. |
 | [RN 195/2009](RN-0195-2009.md) | 15/07/2009 | Revogada | Dispõe sobre a classificação e características dos planos privados de assistência à saúde, regulamenta a sua contratação, institui a orientação para contratação de planos privados de assistência à saúde e dá outras provi… |

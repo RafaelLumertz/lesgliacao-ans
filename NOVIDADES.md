@@ -2,6 +2,15 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 06/12/2026
+
+### Atos da ANS atualizados (2)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RN 198/2009](ans/01-resolucoes-normativas/RN-0198-2009.md) — Vigente — Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS.
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-I.md) — Revogada — RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS
+
 ## 05/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
