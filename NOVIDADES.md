@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 07/12/2026
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 8.080, de 19 de setembro de 1990 — Lei Orgânica da Saúde (SUS)](leis/06-legislacao-correlata/lei-8080-1990.md)
+
 ## 06/12/2026
 
 ### Atos da ANS atualizados (2)
