@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 11/12/2026
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil (contratos, contrato de seguro, associações, sociedades e cooperativas)](leis/08-societario-cooperativas-contratos/lei-10406-2002.md)
+
 ## 07/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
