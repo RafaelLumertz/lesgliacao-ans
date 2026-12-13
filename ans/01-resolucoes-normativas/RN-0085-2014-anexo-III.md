@@ -14,12 +14,10 @@ tema: ""
 assunto: ""
 fonte: "https://componentes-portal.ans.gov.br/link/legislacao/14187"
 id_ans: "14187"
-coletado_em: "2026-11-20"
+coletado_em: "2026-12-13"
 ---
 
 # Resolução Normativa - RN Diretoria Colegiada nº 85, de 23 dezembro 2014
-
-> Este registro é um **anexo** da norma [RN-0085-2014](RN-0085-2014.md), cadastrado separadamente no portal da ANS.
 
 > ⚠️ **REVOGADA**
 

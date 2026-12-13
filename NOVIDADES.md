@@ -2,6 +2,18 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 13/12/2026
+
+### Atos da ANS atualizados (5)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-III.md) — Revogada — RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-III.md) — Revogada — RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-III.md) — Revogada — RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-III.md) — Revogada — RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-III.md) — Revogada — RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS
+
 ## 11/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
