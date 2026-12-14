@@ -2,7 +2,7 @@
 titulo: "Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)"
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 orgao: Presidência da República — Portal da Legislação (Planalto)
-coletado_em: 2026-12-05
+coletado_em: 2026-12-14
 ---
 
 > **Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)**  
@@ -662,6 +662,8 @@ II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo 
 § 8º O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão a ser distribuído pelos partidos às respectivas candidatas, deverão ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas, e a distribuição deverá ser realizada conforme critérios definidos pelos respectivos órgãos de direção e pelas normas estatutárias, considerados a autonomia e o interesse partidário. [(Incluído pela Emenda Constitucional nº 117, de 2022)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc117.htm#art1)
 
 § 9º Dos recursos oriundos do Fundo Especial de Financiamento de Campanha e do fundo partidário destinados às campanhas eleitorais, os partidos políticos devem, obrigatoriamente, aplicar 30% (trinta por cento) em candidaturas de pessoas pretas e pardas, nas circunscrições que melhor atendam aos interesses e às estratégias partidárias. [(Incluído pela Emenda Constitucional nº 133, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc133.htm#art2)
+
+§ 10. É permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 **TÍTULO III**
 
@@ -1335,6 +1337,8 @@ IX - a lei estabelecerá os casos de contratação por tempo determinado para at
 
 X - a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art3)   [(Regulamento)](https://www.planalto.gov.br/ccivil_03/LEIS/LEIS_2001/L10331.htm)
 
+X-A – todo e qualquer valor percebido por agente público de qualquer dos Poderes, relacionado ao exercício de cargo, emprego ou função pública, independentemente da natureza jurídica da parcela, da denominação adotada, da periodicidade ou do caráter normal ou extraordinário do pagamento, deverá ser divulgado, de forma individualizada e discriminada, em portal da transparência do respectivo ente federativo e em portal nacional de remunerações, a ser gerido pela União;    [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
 ~~XI - a lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração dos servidores públicos, observados, como limites máximos e no âmbito dos respectivos poderes, os valores percebidos como remuneração, em espécie, a qualquer título, por membros do Congresso Nacional, Ministros de Estado e Ministros do Supremo Tribunal Federal e seus correspondentes nos Estados, no Distrito Federal e nos Territórios, e, nos Municípios, os valores percebidos como remuneração, em espécie, pelo Prefeito;  [(Vide Lei nº 8.448, de 1992)](https://www.planalto.gov.br/ccivil_03/LEIS/L8448.htm)XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal;  [(Redação dada pela Emenda Constitucional nº 19, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc19.htm#art3)   [(Vide Emenda Constitucional nº 20, de 1998)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc20.htm#art3§3)~~
 
 XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, aplicando-se como limite, nos Municípios, o subsídio do Prefeito, e nos Estados e no Distrito Federal, o subsídio mensal do Governador no âmbito do Poder Executivo, o subsídio dos Deputados Estaduais e Distritais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável este limite aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos;  [(Redação dada pela Emenda Constitucional nº 41, 19.12.2003)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc41.htm#art1)
@@ -1430,6 +1434,8 @@ III - a remuneração do pessoal.  [(Incluído pela Emenda Constitucional nº 19
 § 15. É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. [(Incluído pela Emenda Constitucional nº 103, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc103.htm#art1)
 
 § 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. [(Incluído pela Emenda Constitucional nº 109, de 2021)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc109.htm#art1)
+
+§ 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios poderão instituir, na forma da lei, centros de serviços compartilhados para a gestão unificada de atividades administrativas e de apoio operacional, admitida a cooperação interfederativa e entre Poderes, com vistas à obtenção de economia de escala e eficiência do gasto público. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 ~~Art. 38. Ao servidor público em exercício de mandato eletivo aplicam- se as seguintes disposições:~~
 
@@ -2771,6 +2777,36 @@ Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Dis
 
 § 5º É obrigatória a inclusão no orçamento das entidades de direito público de verba necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 1º de fevereiro, fazendo-se o pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente. [(Redação dada pela Emenda Constitucional nº 136, de 2025)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc136.htm#art1)
 
+§ 5º-A. Ato do Poder Executivo, baseado em diretrizes fixadas pelo Conselho Nacional de Justiça, estabelecerá critérios de conformidade a partir dos quais será cabível incidente processual a ser apreciado por órgão colegiado específico no âmbito do Conselho Nacional de Justiça, garantida a participação do Poder Executivo em sua composição. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º-B. Instaurado o incidente processual de que trata o § 5º-A até dia 31 de dezembro, fica vedada a apresentação pelo Poder Judiciário do respectivo precatório ao Poder Executivo, nos termos do § 5º deste artigo, até a conclusão do incidente: [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – em caso de homologação, o precatório deve ser apresentado nos termos do § 5º deste artigo;  [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – em caso de identificação de vício de conformidade, o precatório deve ser remetido ao juízo de origem para verificação e saneamento. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º-C. Instaurado o incidente de que trata o § 5º-A entre o dia 31 de dezembro e o dia 1º de fevereiro, o precatório, caso apresentado, terá seu pagamento suspenso até a conclusão do incidente. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º-D. Antes de sua inclusão no orçamento da União, os precatórios judiciais apresentados nos termos do § 5º deste artigo e que sejam considerados de elevado valor, consoante definido em ato do Poder Executivo, serão submetidos à câmara de conciliação, no âmbito do Poder Executivo, com vistas ao pagamento por acordo direto com os credores. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º-E. O procedimento relativo à câmara de conciliação de que trata o § 5º-D deste artigo observará o seguinte: [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – as propostas de acordo observarão condições uniformes, publicadas até 1º de março de cada exercício, com percentuais mínimos de deságio fixados por faixa de valor e natureza do crédito, vedada a concessão de condições individuais mais favoráveis, permitido o parcelamento; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – o procedimento de conciliação será concluído até 30 de junho do ano de apresentação do precatório, e aqueles sem acordo homologado até essa data serão incluídos na proposta orçamentária encaminhada no exercício seguinte para pagamento no exercício subsequente; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – homologado o acordo, a despesa correspondente será incluída no projeto de lei orçamentária do exercício seguinte e paga à conta de dotação específica, vedados a redução, a limitação de empenho e o remanejamento das dotações consignadas para essa finalidade; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – o cessionário poderá aderir nas mesmas condições do titular originário, e os honorários contratuais destacados somente serão alcançados com a adesão do respectivo titular; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – serão publicados o valor de face, o deságio e o valor pago de cada precatório; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VI – nenhum precatório será submetido ao procedimento de que trata este parágrafo mais de uma vez; [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VII – a composição e a forma de funcionamento da câmara de conciliação serão definidas em lei, assegurada a representação do Poder Judiciário e do Ministério Público. [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º-F Os precatórios cujos titulares sejam os Estados, o Distrito Federal ou os Municípios que tenham dívidas vencidas e não pagas perante a União, os Estados, o Distrito Federal ou os Municípios, suas autarquias e fundações, inclusive as decorrentes de contratos de refinanciamento, de garantias honradas e de parcelamentos, serão submetidos a procedimento de compensação e somente serão incluídos no orçamento após o encerramento desse procedimento, observado o contraditório, nos termos da lei.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
 § 6º As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder Judiciário, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o pagamento integral e autorizar, a requerimento do credor e exclusivamente para os casos de preterimento de seu direito de precedência ou de não alocação orçamentária do valor necessário à satisfação do seu débito, o sequestro da quantia respectiva.  [(Redação dada pela Emenda Constitucional nº 62, de 2009).](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc62.htm#art1)
 
 § 7º O Presidente do Tribunal competente que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e responderá, também, perante o Conselho Nacional de Justiça.  [(Incluído pela Emenda Constitucional nº 62, de 2009).](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc62.htm#art1)
@@ -3233,7 +3269,9 @@ XI - a disputa sobre direitos indígenas.
 
 § 1º As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a outra parte.
 
-§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal.
+~~§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal.~~
+
+§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou o fato que deu origem à demanda ou onde esteja situada a coisa.   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 ~~§ 3º Serão processadas e julgadas na justiça estadual, no foro do domicílio dos segurados ou beneficiários, as causas em que forem parte instituição de previdência social e segurado, sempre que a comarca não seja sede de vara do juízo federal, e, se verificada essa condição, a lei poderá permitir que outras causas sejam também processadas e julgadas pela justiça estadual.~~
 
@@ -4127,6 +4165,8 @@ b) específica, tendo por base a unidade de medida adotada.  [(Incluído pela Em
 
 § 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez.  [(Incluído pela Emenda Constitucional nº 33, de 2001)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc33.htm#art1)
 
+§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no [inciso I do § 4º do art. 177 desta Constituição.](#art177§4i)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
 ~~Art. 149-A Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio do serviço de iluminação pública, observado o disposto no art. 150, I e III.  [(Incluído pela Emenda Constitucional nº 39, de 2002)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc39.htm#art1)~~
 
 Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. [(Redação dada pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art1)
@@ -4901,6 +4941,52 @@ Art. 164-A. A União, os Estados, o Distrito Federal e os Municípios devem cond
 
 Parágrafo único. A elaboração e a execução de planos e orçamentos devem refletir a compatibilidade dos indicadores fiscais com a sustentabilidade da dívida. [(Incluído pela Emenda Constitucional nº 109, de 2021)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc109.htm#art1)
 
+Art. 164-B. Os Poderes e órgãos constitucionalmente autônomos da União, dos Estados, do Distrito Federal e dos Municípios devem conduzir a criação, a alteração, a gestão e a execução das políticas públicas de forma a preservar a sustentabilidade dos orçamentos públicos.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 1º Para os fins de que trata o **caput** deste artigo, a proposição legislativa ou o ato normativo que crie ou aumente despesa obrigatória de caráter continuado, conceda, amplie ou prorrogue benefício fiscal ou incentivo tributário ou implique renúncia de receita deverá estar acompanhado:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos 2 (dois) exercícios subsequentes;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – de medidas de compensação, no período referido no inciso I deste parágrafo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 2º A compensação deverá ser implementada prévia ou concomitantemente à aprovação de qualquer das medidas de que trata o § 1º deste artigo e consistirá:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – no caso de renúncia de receita, em aumento de receita, proveniente da elevação de alíquotas, ampliação da base de cálculo ou majoração ou criação de tributo ou contribuição;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – no caso de despesa obrigatória de caráter continuado primária, em aumento permanente de receita, proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição, ou redução permanente de despesa primária.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 3º Não será exigida a compensação de que trata o § 2º deste artigo:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – para renúncia de receita estimada no projeto de lei orçamentária anual para o exercício no qual a renúncia se efetiva e que não afete as metas de resultados fiscais previstas no anexo próprio da lei de diretrizes orçamentárias;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – para renúncia de receita dispensada em lei complementar específica;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – na hipótese de despesas sujeitas ao art. 169 desta Constituição;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – para renúncia de receita ou criação ou aumento de despesa obrigatória de caráter continuado de valor irrelevante nos termos da lei de diretrizes orçamentárias; ou   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – caso o aumento de despesa decorra de:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+a) concessão de benefício a quem satisfaça as condições de habilitação previstas na legislação pertinente;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+b) expansão quantitativa do atendimento e dos serviços prestados;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+c) reajustamento de valor do benefício ou serviço, a fim de preservar o seu valor real.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 4º É nula a norma que não atenda ao disposto neste artigo, vedadas a programação e a execução orçamentária para atender obrigação decorrente de lei ou ato normativo editado em descumprimento ao disposto neste artigo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+Art. 164-C. A União manterá programa permanente de aperfeiçoamento da gestão, abrangendo o reconhecimento inicial de direitos, a revisão periódica, a reavaliação e a qualificação cadastral, com a finalidade de prevenir e combater fraudes, irregularidades e pagamentos indevidos no âmbito dos benefícios sociais, assistenciais e previdenciários, em prol da justiça social e da sustentabilidade orçamentária.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 1º O disposto no **caput** deste artigo também se aplica a benefícios e incentivos de natureza tributária previstos na legislação, inclusive em relação à previsão para pessoas jurídicas de:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – prévia habilitação ou autorização administrativa para fruição do benefício ou incentivo;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – teto quantitativo global para a concessão do benefício ou incentivo;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – exigência de contrapartidas ao referido benefício ou incentivo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 2º O projeto de lei orçamentária deverá conter metas e incorporar os efeitos projetados do programa de que trata o **caput** deste artigo às estimativas de receitas primárias e às dotações de despesas primárias.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
 Seção II
 
 DOS ORÇAMENTOS
@@ -4978,6 +5064,86 @@ III - aplica-se exclusivamente às despesas primárias discricionárias.
 § 21. A partir de 2027, as despesas anuais da União com precatórios e requisições de pequeno valor, decorrentes de decisões judiciais transitadas em julgado, de que trata o [art. 100 desta Constituição](#art100.), serão incorporadas gradualmente na apuração da meta de resultado primário estabelecida na lei de diretrizes orçamentárias, de forma cumulativa a cada exercício, em, no mínimo, 10% (dez por cento) do montante previsto dessas despesas.  [(Incluído pela Emenda Constitucional nº 136, de 2025)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc136.htm#art1)
 
 § 22. Para o exercício financeiro de 2026, não será computado na meta de resultado primário estabelecida na lei de diretrizes orçamentárias o valor excedente ao limite de que trata o [art. 107-A do Ato das Disposições Constitucionais Transitórias.](#adctart107a)  [(Incluído pela Emenda Constitucional nº 136, de 2025)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc136.htm#art1)
+
+Art. 165-A. A União instituirá fundo de investimentos estruturantes, de natureza privada e com patrimônio próprio separado do patrimônio da União, com a finalidade de ampliar a taxa de investimento e aumentar a capacidade produtiva da economia nacional.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 1º Os recursos do fundo de que trata este artigo serão provenientes exclusivamente de aportes do orçamento geral da União e dos rendimentos financeiros do fundo, observados a legislação fiscal e o limite de despesas primárias nela previsto, e não se aplicará o disposto no [§ 1º do art. 165](#art165§1) e no [§ 1º do art. 167 desta Constituição.](#art167§1)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 2º Os recursos do fundo serão aplicados exclusivamente em despesas de capital, ressalvado o disposto no inciso V do § 4º deste artigo, nos seguintes eixos:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – desenvolvimento industrial e tecnológico;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – infraestrutura econômica e social;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – agricultura sustentável e digital e segurança alimentar;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – transição climática e energética e minerais; e   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – soberania digital, inteligência artificial e economia criativa.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 3º Os recursos do fundo poderão ser aplicados nas seguintes modalidades:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – financiamento não reembolsável;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – garantia a operações de crédito;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – transferência a instituições financeiras federais com o objetivo de induzir ou apoiar investimentos, nos termos da lei;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – aporte ou pagamento de demais obrigações pecuniárias assumidas pela União, bem como por suas autarquias e fundações, relativos a contratos de concessão patrocinada ou administrativa.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 4º A lei que instituir o fundo de que trata o **caput** deste artigo disporá, no mínimo, sobre:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – a administração, a governança, a execução, a avaliação e a prestação de contas;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – a avaliação dos projetos financiados;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – a publicação de relatório anual de execução física e financeira dos projetos;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – regras prudenciais de aplicação dos recursos;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – a remuneração do agente financeiro do fundo e das instituições financeiras habilitadas e as despesas com a administração do fundo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º O fundo de que trata este artigo sujeita-se à fiscalização do Tribunal de Contas da União, nos termos do parágrafo único do [art. 70 desta Constituição.](#art70)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 6º As bancadas estaduais e as comissões permanentes de ambas as Casas do Congresso Nacional encaminharão ao Poder Executivo propostas de investimentos prioritários.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 7º A execução dos investimentos custeados pelo fundo de que trata este artigo obrigatoriamente observará os indicadores de atividade econômica.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+Art. 165-B. Fica criado o Conselho Federal de Governança Fiscal, com o objetivo precípuo de zelar pelo equilíbrio fiscal do País, composto pelos seguintes membros:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – Presidente da República;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – Presidente da Câmara dos Deputados;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – Presidente do Senado Federal;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – Presidente do Supremo Tribunal Federal;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – Presidente do Tribunal de Contas da União;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VI – Ministro de Estado da Fazenda;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VII – Ministro de Estado do Planejamento e Orçamento;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VIII – Advogado-Geral da União;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IX – Procurador-Geral da República;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+X – Defensor Público-Geral federal.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 1º Compete ao Conselho Federal de Governança Fiscal:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – acompanhar e avaliar os resultados da política fiscal;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – estabelecer diretrizes de distribuição equânime de esforços e medidas de eficiência fiscal;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – promover a harmonização e a coordenação de ações entre os Poderes e órgãos representados por seus integrantes, no que se refere à gestão fiscal; e   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – propor alterações normativas que resultem em maior eficiência e equidade na alocação e execução do gasto público, na arrecadação de receitas, no controle do endividamento e na transparência da gestão fiscal.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 2º Nas atividades de acompanhamento e avaliação dos resultados da gestão fiscal, o Conselho Federal de Governança Fiscal terá o assessoramento técnico dos responsáveis pelos órgãos centrais de orçamento e finanças de cada Poder e órgão referidos no **caput** deste artigo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 3º Ato do Conselho disporá sobre a sua composição e forma de funcionamento.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 
@@ -5070,6 +5236,28 @@ IV - (revogado).  [(Redação dada pela Emenda Constitucional nº 100, de 2019)]
 § 19. Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo.    [(Redação dada pela Emenda Constitucional nº 126, de 2022)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc126.htm#art1)   [(Vide ADI 7697)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6997560)
 
 § 20. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a conclusão da obra ou do empreendimento.  [(Incluído pela Emenda Constitucional nº 100, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc100.htm#art1)   [(Produção de efeito)](#art4)    [(Vide ADI 7697)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6997560)
+
+§ 21. Na hipótese de apuração, pelo Banco Central do Brasil, de crescimento interanual da dívida bruta do governo geral em percentual do Produto Interno Bruto (PIB) em relação ao exercício anterior ao da elaboração do projeto de lei orçamentária anual, o referido projeto e a respectiva lei, inclusive seus créditos adicionais, observarão os seguintes limites:   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – 70% (setenta por cento) do valor global, para despesas de custeio administrativo, conforme a lei de diretrizes orçamentárias;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – 90% (noventa por cento) do valor global, para as despesas de que tratam os §§ 9º e 12 deste artigo e demais emendas não impositivas, excetuadas, dentre as não impositivas, as que se enquadrem nas hipóteses previstas no inciso III do § 3º deste artigo;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+III – 80% (oitenta por cento) do valor total previsto em demonstrativo de gastos tributários, nos termos de ato do Poder Executivo, excetuadas as hipóteses previstas nesta Constituição;   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+IV – 70% (setenta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, de que trata o [art. 16-C da Lei nº 9.504, de 30 de setembro de 1997](https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art16c) (Lei das Eleições);   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+V – vedação de compensação de débitos de tributos de que trata o  [art. 195 desta Constituição](#art195), com créditos relativos a outros tributos administrados pela Secretaria Especial da Receita Federal do Brasil; e   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+VI – correção pela variação do IPCA do exercício anterior, para o montante da despesa de pessoal e de encargos com pessoal de cada um dos Poderes ou órgãos autônomos, excluídos os montantes relativos à reposição do quadro de pessoal para manutenção do quantitativo vigente, os montantes concedidos por força de sentença judicial e os montantes devidos em virtude de determinação legal anterior à vigência deste dispositivo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 22. O limite de que trata o inciso I do § 21 deste artigo será considerado relativamente à dotação do exercício de 2026, corrigida pelo IPCA, e não se aplica às ações e serviços públicos de saúde de que trata o art. 198 nem às despesas com manutenção e desenvolvimento do ensino a que se refere o [art. 212 desta Constituição.](#art212)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 23. O disposto no § 21 deste artigo produzirá efeito a partir da lei orçamentária anual de 2027.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 24. A redução decorrente da aplicação do limite previsto no inciso II do § 21 deste artigo produz efeitos exclusivamente no exercício a que se refere o limite e será desconsiderada na apuração do valor global das emendas parlamentares nos exercícios subsequentes.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 25. A vedação a que se refere o inciso V do § 21 deste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep), de que trata o art. 239, e da Contribuição para Financiamento da Seguridade Social (Cofins), de que tratam a [alínea “b” do inciso I](#art195ib) e o [IV do **caput** do art. 195 desta Constituição](#art195iv), com débitos da Contribuição Social sobre Bens e Serviços (CBS), prevista no [inciso V do **caput** do art. 195 desta Constituição](#art195v).   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 Art. 166-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de: [(Incluído pela Emenda Constitucional nº 105, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc105.htm#art1)   [(Vide ADI 7697)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6997560)
 
@@ -5372,6 +5560,18 @@ II - os direitos dos usuários;
 III - política tarifária;
 
 IV - a obrigação de manter serviço adequado.
+
+Art. 175-A. As obrigações pecuniárias assumidas pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, bem como por suas autarquias e fundações, em contratos de concessão comum, patrocinada ou administrativa, serão pagas na forma e nos prazos estabelecidos no contrato, não se lhes aplicando o disposto no [art. 100 desta Constituição.](#art100)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 1º O disposto no **caput** deste artigo abrange as contraprestações, os aportes de recursos, os valores devidos a título de recomposição do equilíbrio econômico-financeiro e as indenizações decorrentes da extinção do contrato.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 2º É obrigatória a inclusão, no orçamento de cada exercício, da dotação necessária ao pagamento das obrigações nele exigíveis tratadas neste artigo e, no orçamento do exercício seguinte, da dotação necessária ao pagamento integral das obrigações vencidas e não pagas, com os acréscimos previstos no contrato.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 3º Não consignada a dotação de que trata o § 2º deste artigo ou não efetuado o pagamento no exercício a que ela se refere, o juízo competente determinará, a requerimento do credor, o prazo para que a agência reguladora ou, na sua ausência, o órgão ou entidade gestora do contrato defina e implemente a forma de recomposição e, esgotado o prazo sem a efetiva recomposição, ocorrerá o sequestro da quantia necessária à satisfação do débito.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 4º Os Estados, o Distrito Federal e os Municípios poderão vincular as receitas a que se refere o [§ 4º do art. 167 desta Constituição](#art167§4) ao pagamento das obrigações de que trata este artigo e à prestação de garantia desse pagamento.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 5º As obrigações decorrentes de contraprestações, os aportes de recursos, os valores devidos a título de recomposição do equilíbrio econômico-financeiro e as indenizações decorrentes da extinção do contrato ficam ressalvadas de qualquer restrição a sua execução orçamentária e financeira prevista em legislação infraconstitucional.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 Art. 176. As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União, garantida ao concessionário a propriedade do produto da lavra.
 
@@ -5689,11 +5889,19 @@ V - sobre bens e serviços, nos termos de lei complementar.  [(Incluído pela Em
 
 § 16. Aplica-se à contribuição prevista no inciso V do **caput** o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.  [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art1)
 
-§ 17. A contribuição prevista no inciso V do **caput** não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239.  [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art1)
-
-§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do **caput** a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda.  [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art1)
-
 § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º.  [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art1)
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o [inciso V do **caput** do art. 203 desta Constituição](#art203v), exclusivamente na forma da lei.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 > Seção II
 >
@@ -6123,7 +6331,9 @@ XIII - a utilização dos recursos a que se refere o § 5º do art. 212 desta Co
 
 XIV - no exercício de 2025, da complementação de que trata o inciso V do**caput**, até 10% (dez por cento) dos valores de cada uma das modalidades referidas nesse dispositivo poderão ser repassados pela União para ações de fomento à criação de matrículas em tempo integral na educação básica pública, considerados indicadores de atendimento, melhoria da qualidade e redução de desigualdades, mantida a classificação orçamentária do repasse como Fundeb, não se aplicando, para fins deste inciso, os critérios de que tratam as alíneas "a", "b" e "c" do inciso V deste artigo;    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art1)
 
-XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I do**caput**deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação.    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art1)
+~~XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I do**caput**deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação.    [(Incluído pela Emenda Constitucional nº 135, de 2024)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc135.htm#art1)~~
+
+XV – a partir do exercício de 2027, no mínimo 8% (oito por cento) dos recursos dos fundos referidos no inciso I do  **caput** deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação.   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 § 1º O cálculo do VAAT, referido no inciso VI do **caput** deste artigo, deverá considerar, além dos recursos previstos no inciso II do **caput** deste artigo, pelo menos, as seguintes disponibilidades:   [(Incluído pela Emenda Constitucional nº 108, de 2020)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc108.htm#art1)
 
@@ -7981,19 +8191,33 @@ II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscai
 
 Art. 126. A partir de 2027:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-I - serão cobrados:
+~~I - serão cobrados:a) a contribuição prevista no art. 195, V, da Constituição Federal;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~[(Revogado pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art8)
 
-a) a contribuição prevista no art. 195, V, da Constituição Federal;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+~~b) o imposto previsto no art. 153, VIII, da Constituição Federal;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~[(Revogado pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art8)
 
-b) o imposto previsto no art. 153, VIII, da Constituição Federal;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+I – será cobrada a contribuição prevista no inciso V do **caput** do art. 195 da Constituição Federal;   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
-II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+a) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
-III - o imposto previsto no art. 153, IV, da Constituição Federal:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+b) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
-a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+~~II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~
 
-b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+II – serão extintas as contribuições previstas na [alínea ‘b’ do inciso I](#art195ib) e no  [inciso IV do **caput** do art. 195 e a contribuição](#art195iv) para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste **caput**;   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+~~III - o imposto previsto no art. 153, IV, da Constituição Federal:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~
+
+III – o imposto previsto no inciso IV do **caput** do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos:   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no inciso VIII do **caput** do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do **caput** do [art. 126-A deste Ato das Disposições Constitucionais Transitórias](#adcart126a).   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+Art. 126-A. A partir da produção de efeito das alíquotas a que se refere o [inciso VI do § 6º do art. 153 da Constituição Federal:](#art153§6vi)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+I – será cobrado o imposto previsto no [inciso VIII do **caput** do art. 153 da Constituição Federal;](#art153viii) e   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+
+II – cessará a incidência do imposto previsto no [inciso IV do  **caput** do art. 153](#art153iv) sobre os produtos de que trata a [alínea ‘b’ do inciso III do **caput** do art. 126 deste Ato das Disposições Constitucionais Transitórias.](#adcart126iiib)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 Art. 127. Em 2027 e 2028, o imposto previsto no   [art. 156-A da Constituição Federal](#art156a) será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
