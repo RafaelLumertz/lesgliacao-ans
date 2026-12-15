@@ -2,7 +2,7 @@
 titulo: "Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)"
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 orgao: Presidência da República — Portal da Legislação (Planalto)
-coletado_em: 2026-12-14
+coletado_em: 2026-12-15
 ---
 
 > **Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)**  
@@ -5257,7 +5257,7 @@ VI – correção pela variação do IPCA do exercício anterior, para o montant
 
 § 24. A redução decorrente da aplicação do limite previsto no inciso II do § 21 deste artigo produz efeitos exclusivamente no exercício a que se refere o limite e será desconsiderada na apuração do valor global das emendas parlamentares nos exercícios subsequentes.   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
-§ 25. A vedação a que se refere o inciso V do § 21 deste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep), de que trata o art. 239, e da Contribuição para Financiamento da Seguridade Social (Cofins), de que tratam a [alínea “b” do inciso I](#art195ib) e o [IV do **caput** do art. 195 desta Constituição](#art195iv), com débitos da Contribuição Social sobre Bens e Serviços (CBS), prevista no [inciso V do **caput** do art. 195 desta Constituição](#art195v).   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+§ 25. A vedação a que se refere o inciso V do § 21 deste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep), de que trata o art. 239, e da Contribuição para Financiamento da Seguridade Social (Cofins), de que tratam a [alínea “b” do inciso I](#art195ib) e o [IV do **caput** do art. 195 desta Constituição](#art195iv), com débitos da Contribuição Social sobre Bens e Serviços (CBS), prevista no [inciso V do **caput** do art. 195 desta Constituição](#art195-5).   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
 
 Art. 166-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de: [(Incluído pela Emenda Constitucional nº 105, de 2019)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc105.htm#art1)   [(Vide ADI 7697)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6997560)
 
@@ -8195,31 +8195,35 @@ Art. 126. A partir de 2027:   [(Incluído pela Emenda Constitucional nº 132, de
 
 ~~b) o imposto previsto no art. 153, VIII, da Constituição Federal;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~[(Revogado pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art8)
 
-I – será cobrada a contribuição prevista no inciso V do **caput** do art. 195 da Constituição Federal;   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+I – será cobrada a contribuição prevista no [inciso V do **caput** do art. 195 da Constituição Federal;](#art195-5)   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-a) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+a) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-b) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+b) (revogada);   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
 ~~II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~
 
-II – serão extintas as contribuições previstas na [alínea ‘b’ do inciso I](#art195ib) e no  [inciso IV do **caput** do art. 195 e a contribuição](#art195iv) para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste **caput**;   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+II – serão extintas as contribuições previstas na [alínea ‘b’ do inciso I](#art195ib) e no  [inciso IV do **caput** do art. 195 e a contribuição](#art195iv) para o Programa de Integração Social de que trata o   [art. 239, todos da Constituição Federal](#art239.0), desde que instituída a contribuição referida no inciso I deste **caput**;    [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
 ~~III - o imposto previsto no art. 153, IV, da Constituição Federal:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)~~
 
-III – o imposto previsto no inciso IV do **caput** do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos:   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+III – o imposto previsto no   [inciso IV do caput do art. 153 da Constituição Federal](#art153iv) terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos:    [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no inciso VIII do **caput** do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do **caput** do [art. 126-A deste Ato das Disposições Constitucionais Transitórias](#adcart126a).   [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no   [inciso VIII do caput do art. 153 da Constituição Federal](#art153viii), nos termos da lei complementar que o instituiu, observado o disposto no  [inciso II do caput do art. 126-A deste Ato das Disposições Constitucionais Transitórias.](#adctart126a-2)    [(Redação dada pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-Art. 126-A. A partir da produção de efeito das alíquotas a que se refere o [inciso VI do § 6º do art. 153 da Constituição Federal:](#art153§6vi)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+Art. 126-A. A partir da produção de efeito das alíquotas a que se refere o [inciso VI do § 6º do art. 153 da Constituição Federal:](#art153§6vi)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-I – será cobrado o imposto previsto no [inciso VIII do **caput** do art. 153 da Constituição Federal;](#art153viii) e   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+I – será cobrado o imposto previsto no
 
-II – cessará a incidência do imposto previsto no [inciso IV do  **caput** do art. 153](#art153iv) sobre os produtos de que trata a [alínea ‘b’ do inciso III do **caput** do art. 126 deste Ato das Disposições Constitucionais Transitórias.](#adcart126iiib)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art1)
+ [inciso VIII do caput do art. 153 da Constituição Federal](#art153-8); e    [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
 
-Art. 127. Em 2027 e 2028, o imposto previsto no   [art. 156-A da Constituição Federal](#art156a) será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+II – cessará a incidência do imposto previsto no [inciso IV do  **caput** do art. 153](#art153iv) sobre os produtos de que trata a [alínea ‘b’ do inciso III do **caput** do art. 126 deste Ato das Disposições Constitucionais Transitórias.](#adcart126iiib)   [(Incluído pela Emenda Constitucional nº 143, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm#art5)
+
+Art. 127. Em 2027 e 2028, o imposto previsto no
+
+  [art. 156-A da Constituição Federal](#art156a) será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 Parágrafo único. No período referido no **caput**, a alíquota da contribuição prevista no art. 195, V, da Constituição Federal, será reduzida em 0,1 (um décimo) ponto percentual.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8251,11 +8255,17 @@ b) do imposto previsto no art. 153, IV; e   [(Incluído pela Emenda Constitucion
 
 c) do imposto previsto no art. 153, V, da Constituição Federal, sobre operações de seguros;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-II - de 2029 a 2033, que a receita dos Estados e do Distrito Federal com o imposto previsto no   [art. 156-A da Constituição Federal](#art156a) seja equivalente à redução:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+II - de 2029 a 2033, que a receita dos Estados e do Distrito Federal com o imposto previsto no
 
-a) da receita do imposto previsto no   [art. 155, II, da Constituição Federal](#art155ii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+  [art. 156-A da Constituição Federal](#art156a) seja equivalente à redução:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-b) das receitas destinadas a fundos estaduais financiados por contribuições estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o   [art. 155, II, da Constituição Federal](#art155ii), em funcionamento em 30 de abril de 2023, excetuadas as receitas dos fundos mantidas na forma do art. 136 deste Ato das Disposições Constitucionais Transitórias;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+a) da receita do imposto previsto no
+
+  [art. 155, II, da Constituição Federal](#art155ii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+
+b) das receitas destinadas a fundos estaduais financiados por contribuições estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o
+
+  [art. 155, II, da Constituição Federal](#art155ii), em funcionamento em 30 de abril de 2023, excetuadas as receitas dos fundos mantidas na forma do art. 136 deste Ato das Disposições Constitucionais Transitórias;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 III - de 2029 a 2033, que a receita dos Municípios e do Distrito Federal com o imposto previsto no art. 156-A seja equivalente à redução da receita do imposto previsto no art. 156, III, ambos da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8271,7 +8281,9 @@ II - Teto de Referência Total: a média da receita no período de 2012 a 2021, 
 
 III - Receita-Base da União: a receita da União com a contribuição prevista no art. 195, V, e com o imposto previsto no art. 153, VIII, ambos da Constituição Federal, apurada como proporção do PIB;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-IV - Receita-Base dos Entes Subnacionais: a receita dos Estados, do Distrito Federal e dos Municípios com o imposto previsto no   [art. 156-A da Constituição Federal,](#art156a) deduzida da parcela a que se refere a alínea "b" do inciso II do **caput**, apurada como proporção do PIB;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+IV - Receita-Base dos Entes Subnacionais: a receita dos Estados, do Distrito Federal e dos Municípios com o imposto previsto no
+
+  [art. 156-A da Constituição Federal,](#art156a) deduzida da parcela a que se refere a alínea "b" do inciso II do **caput**, apurada como proporção do PIB;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 V - Receita-Base Total: a soma da Receita-Base da União com a Receita-Base dos Entes Subnacionais, sendo essa última:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8303,7 +8315,9 @@ II - no caso do § 5º, proporcionais para as alíquotas de referência federal,
 
 § 10. O cálculo das alíquotas a que se refere este artigo será realizado com base em propostas encaminhadas pelo Poder Executivo da União e pelo Comitê Gestor do Imposto sobre Bens e Serviços, que deverão fornecer ao Tribunal de Contas da União todos os subsídios necessários, mediante o compartilhamento de dados e informações, nos termos de lei complementar.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-Art. 131. De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o   [art. 156-A da Constituição Federal](#art156a) será distribuído a esses entes federativos conforme o disposto neste artigo.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+Art. 131. De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o
+
+  [art. 156-A da Constituição Federal](#art156a) será distribuído a esses entes federativos conforme o disposto neste artigo.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 § 1º Serão retidos do produto da arrecadação do imposto de cada Estado, do Distrito Federal e de cada Município apurada com base nas alíquotas de referência de que trata o art. 130 deste Ato das Disposições Constitucionais Transitórias, nos termos dos arts. 149-C e 156-A, § 4º, II, e § 5º, I e IV, antes da aplicação do disposto no art. 158, IV, "b", todos da Constituição Federal:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8323,13 +8337,19 @@ b) as receitas destinadas aos fundos estaduais de que trata o art. 130, II, "b",
 
 II - no caso do Distrito Federal:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-a) a arrecadação do imposto previsto no   [art. 155, II, da Constituição Federal](#art155ii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+a) a arrecadação do imposto previsto no
 
-b) a arrecadação do imposto previsto no   [art. 156, III, da Constituição Federal](#art156iii);   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+  [art. 155, II, da Constituição Federal](#art155ii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+
+b) a arrecadação do imposto previsto no
+
+  [art. 156, III, da Constituição Federal](#art156iii);   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 III - no caso dos Municípios:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-a) a arrecadação do imposto previsto no   [art. 156, III, da Constituição Federal](#art156iii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+a) a arrecadação do imposto previsto no
+
+  [art. 156, III, da Constituição Federal](#art156iii); e   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 b) a parcela creditada na forma do art. 158, IV, "a", da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8351,7 +8371,9 @@ II - constituirão as bases de cálculo de que tratam os arts. 29-A, 198, § 2º
 
 III - poderão ser vinculados para prestação de garantias às operações de crédito por antecipação de receita previstas no art. 165, § 8º, para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia, nos termos do art. 167, § 4º, todos da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-§ 6º Durante o período de que trata o **caput** deste artigo, é vedado aos Estados, ao Distrito Federal e aos Municípios fixar alíquotas próprias do imposto de que trata o   [art. 156-A da Constituição Federal](#art156a) inferiores às necessárias para garantir as retenções de que tratam o § 1º deste artigo e o art. 132 deste Ato das Disposições Constitucionais Transitórias.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+§ 6º Durante o período de que trata o **caput** deste artigo, é vedado aos Estados, ao Distrito Federal e aos Municípios fixar alíquotas próprias do imposto de que trata o
+
+  [art. 156-A da Constituição Federal](#art156a) inferiores às necessárias para garantir as retenções de que tratam o § 1º deste artigo e o art. 132 deste Ato das Disposições Constitucionais Transitórias.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 Art. 132. Do imposto dos Estados, do Distrito Federal e dos Municípios apurado com base nas alíquotas de referência de que trata o art. 130 deste Ato das Disposições Constitucionais Transitórias, deduzida a retenção de que trata o art. 131, § 1º, será retido montante correspondente a 5% (cinco por cento) para distribuição aos entes com as menores razões entre:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8371,7 +8393,9 @@ II - a receita média apurada na forma do inciso II do **caput**.   [(Incluído 
 
 Art. 133. Os tributos de que tratam os arts. 153, IV, 155, II, 156, III, e 195, I, "b", e IV, e a contribuição para o Programa de Integração Social a que se refere o art. 239 não integrarão a base de cálculo do imposto de que trata o art. 156-A e da contribuição de que trata o art. 195, V, todos da Constituição Federal.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-Art. 134. Os saldos credores relativos ao imposto previsto no   [art. 155, II, da Constituição Federal](#art155ii), existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+Art. 134. Os saldos credores relativos ao imposto previsto no
+
+  [art. 155, II, da Constituição Federal](#art155ii), existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 § 1º O disposto neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham sido homologados pelos respectivos entes federativos, observadas as seguintes diretrizes:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8381,7 +8405,9 @@ II - na ausência de resposta ao pedido de homologação no prazo a que se refer
 
 § 2º Aplica-se o disposto neste artigo também aos créditos reconhecidos após o prazo previsto no **caput**.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-§ 3º O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o   [art. 156-A da Constituição Federal](#art156a):   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+§ 3º O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o
+
+  [art. 156-A da Constituição Federal](#art156a):   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 I - pelo prazo remanescente, apurado nos termos do [art. 20, § 5º, da Lei Complementar nº 87, de 13 de setembro de 1996](https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp87.htm#art20§5), para os créditos relativos à entrada de mercadorias destinadas ao ativo permanente;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
@@ -8401,11 +8427,15 @@ III - a forma pela qual o crédito de que trata este artigo poderá ser ressarci
 
 Art. 135. Lei complementar disciplinará a forma de utilização dos créditos, inclusive presumidos, do imposto de que trata o art. 153, IV, e das contribuições de que tratam o art. 195, I, "b", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, todos da Constituição Federal, não apropriados ou não utilizados até a extinção, mantendo-se, apenas para os créditos que cumpram os requisitos estabelecidos na legislação vigente na data da extinção de tais tributos, a permissão para compensação com outros tributos federais, inclusive com a contribuição prevista no inciso V do **caput** do art. 195 da Constituição Federal, ou ressarcimento em dinheiro.   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o   [art. 155, II, da Constituição Federal](#art155ii), poderão instituir contribuições semelhantes, não vinculadas ao referido imposto, observado que:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o
+
+  [art. 155, II, da Constituição Federal](#art155ii), poderão instituir contribuições semelhantes, não vinculadas ao referido imposto, observado que:   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 I - a alíquota ou o percentual de contribuição não poderão ser superiores e a base de incidência não poderá ser mais ampla que os das respectivas contribuições vigentes em 30 de abril de 2023;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
-II - a instituição de contribuição nos termos deste artigo implicará a extinção da contribuição correspondente, vinculada ao imposto de que trata o   [art. 155, II, da Constituição Federal,](#art155ii) vigente em 30 de abril de 2023;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
+II - a instituição de contribuição nos termos deste artigo implicará a extinção da contribuição correspondente, vinculada ao imposto de que trata o
+
+  [art. 155, II, da Constituição Federal,](#art155ii) vigente em 30 de abril de 2023;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
 III - a destinação de sua receita deverá ser a mesma das contribuições vigentes em 30 de abril de 2023;   [(Incluído pela Emenda Constitucional nº 132, de 2023)](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm#art2)
 
