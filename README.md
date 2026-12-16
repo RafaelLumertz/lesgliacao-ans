@@ -9,8 +9,8 @@ Acervo organizado da legislação brasileira que afeta as **operadoras de planos
 | Pasta | O que tem | Qtde |
 | --- | --- | ---: |
 | [`leis/`](leis/README.md) | Constituição, leis, decretos e MPs (Planalto) que afetam as operadoras: marco legal (Lei nº 9.656/1998 com histórico de redações e todas as normas que a alteraram), agências reguladoras, fiscalização e regimes especiais, tributação, direito societário, consumidor, coberturas assistenciais e direitos dos pacientes | 89 |
-| [`ans/`](ans/README.md) | Atos normativos da ANS com texto integral, anexos e histórico | 4717 |
-| [`ans/01-resolucoes-normativas/`](ans/01-resolucoes-normativas/README.md) | Todas as Resoluções Normativas (RN) disponíveis no portal da ANS | 702 |
+| [`ans/`](ans/README.md) | Atos normativos da ANS com texto integral, anexos e histórico | 4721 |
+| [`ans/01-resolucoes-normativas/`](ans/01-resolucoes-normativas/README.md) | Todas as Resoluções Normativas (RN) disponíveis no portal da ANS | 703 |
 | [`rol-de-procedimentos/`](rol-de-procedimentos/README.md) | **Rol de Procedimentos e Eventos em Saúde**: anexos vigentes, lista de procedimentos (tabelas e planilha), Diretrizes de Utilização separadas por DUT e histórico de tudo o que cada norma incluiu, excluiu ou alterou — atualizado automaticamente | |
 | [`NOVIDADES.md`](NOVIDADES.md) | Registro das atualizações automáticas: atos novos, normas alteradas e leis novas | |
 | [`HISTORICO.md`](HISTORICO.md) | Linha do tempo dos marcos legais e produção normativa por ano | |
@@ -21,7 +21,7 @@ Acervo organizado da legislação brasileira que afeta as **operadoras de planos
 
 | Categoria | Atos | Vigentes |
 | --- | ---: | ---: |
-| [Resoluções Normativas (RN)](ans/01-resolucoes-normativas/README.md) | 702 | 266 |
+| [Resoluções Normativas (RN)](ans/01-resolucoes-normativas/README.md) | 703 | 266 |
 | [Instruções Normativas (IN)](ans/02-instrucoes-normativas/README.md) | 272 | 42 |
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](ans/03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](ans/04-resolucoes-consu/README.md) | 26 | 8 |
@@ -29,7 +29,7 @@ Acervo organizado da legislação brasileira que afeta as **operadoras de planos
 | [Resoluções Regimentais (RR)](ans/06-resolucoes-regimentais/README.md) | 40 | 20 |
 | [Pareceres da PROGE](ans/07-pareceres-proge/README.md) | 19 | 19 |
 | [Entendimentos da DIFIS](ans/08-entendimentos-difis/README.md) | 13 | 12 |
-| [Resoluções Operacionais (RO) — operadoras específicas](ans/09-resolucoes-operacionais/README.md) | 3186 | 3157 |
+| [Resoluções Operacionais (RO) — operadoras específicas](ans/09-resolucoes-operacionais/README.md) | 3189 | 3160 |
 | [Comunicados](ans/10-comunicados/README.md) | 102 | 102 |
 | [Portarias](ans/11-portarias/README.md) | 47 | 46 |
 | [Despachos](ans/12-despachos/README.md) | 5 | 5 |

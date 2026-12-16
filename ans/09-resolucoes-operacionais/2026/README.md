@@ -1,9 +1,12 @@
 # Resoluções Operacionais (RO) — atos sobre operadoras específicas — 2026
 
-112 atos.
+115 atos.
 
 | Ato | DOU | Situação | Ementa |
 | --- | --- | --- | --- |
+| [RO 3201/2026](RO-3201-2026.md) | 16/12/2026 | Vigente | Dispõe sobre a instauração do regime especial de Direção Técnica na operadora DONA SAÚDE CLINICAS LTDA |
+| [RO 3199/2026](RO-3199-2026.md) | 16/12/2026 | Vigente | Dispõe sobre a instauração do regime especial de Direção Técnica na operadora AMPLA PLANOS DE SAUDE LTDA |
+| [RO 3.200/2026](RO-0003-200-2026.md) | 16/12/2026 | Vigente | Dispõe sobre a instauração do regime especial de Direção Técnica na operadora BLUE MED SAUDE LTDA |
 | [RO 3198/2026](RO-3198-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a instauração do regime de direção fiscal na operadora Med-Tour Administradora de Benefícios e Empreendimentos Ltda. |
 | [RO 3197/2026](RO-3197-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Associação Assistencial de Saúde Suplementar Cruz Azul Saúde, Registro ANS nº 41.175-2. |
 | [RO 3196/2026](RO-3196-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a determinação da alienação da carteira da Gocare Planos de Saúde Ltda. |

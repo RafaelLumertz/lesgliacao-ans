@@ -1,10 +1,10 @@
 # Resoluções Operacionais (RO) — atos sobre operadoras específicas
 
-3186 atos (3157 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
+3189 atos (3160 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
 
 | Ano | Atos |
 | --- | ---: |
-| [2026](2026/README.md) | 112 |
+| [2026](2026/README.md) | 115 |
 | [2025](2025/README.md) | 127 |
 | [2024](2024/README.md) | 88 |
 | [2023](2023/README.md) | 88 |

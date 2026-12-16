@@ -2,7 +2,7 @@
 titulo: "Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)"
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 orgao: Presidência da República — Portal da Legislação (Planalto)
-coletado_em: 2026-12-15
+coletado_em: 2026-12-16
 ---
 
 > **Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)**  
@@ -368,7 +368,9 @@ XIII - duração do trabalho normal não superior a 8 (oito) horas diárias e 40
 
 XIV - jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva;
 
-XV - repouso semanal remunerado, preferencialmente aos domingos;  [(Vide Emenda Constitucional nº 141, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm#art1) [(Vigência)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm#art10)
+~~XV - repouso semanal remunerado, preferencialmente aos domingos;~~
+
+XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos;  [(Redação dada pela Emenda Constitucional nº 141, de 2026)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm#art1) [(Vigência)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm#art10)
 
 XVI - remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal;  [(Vide Del 5.452, art. 59 § 1º)](https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del5452.htm#art59§1)
 

@@ -4,6 +4,24 @@ Registro automático das atualizações do acervo (mais recentes primeiro).
 
 ## 16/12/2026
 
+### Novos atos da ANS (4)
+
+- [RO 3201/2026](ans/09-resolucoes-operacionais/2026/RO-3201-2026.md) — Vigente — Dispõe sobre a instauração do regime especial de Direção Técnica na operadora DONA SAÚDE CLINICAS LTDA
+- [RO 3.200/2026](ans/09-resolucoes-operacionais/2026/RO-0003-200-2026.md) — Vigente — Dispõe sobre a instauração do regime especial de Direção Técnica na operadora BLUE MED SAUDE LTDA
+- [RO 3199/2026](ans/09-resolucoes-operacionais/2026/RO-3199-2026.md) — Vigente — Dispõe sobre a instauração do regime especial de Direção Técnica na operadora AMPLA PLANOS DE SAUDE LTDA
+- [RN 685/2026](ans/01-resolucoes-normativas/RN-0685-2026.md) — Não vigente — Altera a Resolução Normativa - RN nº 465, de 24 de fevereiro de 2021, que dispõe sobre o Rol de Procedimentos e Eventos em Saúde no âmbito da Saúde Suplementar, para regulamentar a cobertura obrigatór
+
+### Rol de Procedimentos atualizado
+
+- RN 684/2026 — Anexo I: 3 incluídos, 2 excluídos, 0 alterados; Anexo II: 1 DUTs incluídas, 4 alteradas, 0 excluídas
+- Detalhes: [histórico do Rol](rol-de-procedimentos/historico/README.md)
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)](leis/00-constituicao/constituicao-federal-1988.md)
+
+## 16/12/2026
+
 ### Novos atos da ANS (6)
 
 - [RO 3198/2026](ans/09-resolucoes-operacionais/2026/RO-3198-2026.md) — Vigente — Dispõe sobre a instauração do regime de direção fiscal na operadora Med-Tour Administradora de Benefícios e Empreendimentos Ltda.
