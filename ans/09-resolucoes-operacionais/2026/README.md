@@ -1,9 +1,15 @@
 # Resoluções Operacionais (RO) — atos sobre operadoras específicas — 2026
 
-106 atos.
+112 atos.
 
 | Ato | DOU | Situação | Ementa |
 | --- | --- | --- | --- |
+| [RO 3198/2026](RO-3198-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a instauração do regime de direção fiscal na operadora Med-Tour Administradora de Benefícios e Empreendimentos Ltda. |
+| [RO 3197/2026](RO-3197-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Associação Assistencial de Saúde Suplementar Cruz Azul Saúde, Registro ANS nº 41.175-2. |
+| [RO 3196/2026](RO-3196-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a determinação da alienação da carteira da Gocare Planos de Saúde Ltda. |
+| [RO 3195/2026](RO-3195-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a instauração do regime de direção fiscal na operadora Gocare Planos de Saúde Ltda. |
+| [RO 3194/2026](RO-3194-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a comercialização de planos ou produtos da operadora Infinity Saúde Suplementar Ltda. |
+| [RO 3193/2026](RO-3193-2026.md) | 15/12/2026 | Vigente | Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Sociedade Benecap de Assistência à Saúde, Registro ANS nº 41.589-8. |
 | [RO 3192/2026](RO-3192-2026.md) | 25/11/2026 | Vigente | Dispõe sobre a instauração do regime de direção fiscal na operadora SANTO ANDRÉ PLANOS DE ASSISTÊNCIA MÉDICA LTDA. |
 | [RO 3191/2026](RO-3191-2026.md) | 25/11/2026 | Vigente | Dispõe sobre a instauração do regime de direção fiscal na IBBCA 2008 GESTÃO EM SAÚDE LTDA. |
 | [RO 3.190/2026](RO-0003-190-2026.md) | 25/11/2026 | Vigente | Dispõe sobre o encerramento do regime de direção fiscal da operadora UNIMED FRUTAL COOPERATIVA DE TRABALHO MÉDICO LTDA. |

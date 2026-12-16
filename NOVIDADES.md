@@ -2,6 +2,21 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 16/12/2026
+
+### Novos atos da ANS (6)
+
+- [RO 3198/2026](ans/09-resolucoes-operacionais/2026/RO-3198-2026.md) — Vigente — Dispõe sobre a instauração do regime de direção fiscal na operadora Med-Tour Administradora de Benefícios e Empreendimentos Ltda.
+- [RO 3197/2026](ans/09-resolucoes-operacionais/2026/RO-3197-2026.md) — Vigente — Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Associação Assistencial de Saúde Suplementar Cruz Azul Saúde, Registro ANS nº 41.175-2.
+- [RO 3196/2026](ans/09-resolucoes-operacionais/2026/RO-3196-2026.md) — Vigente — Dispõe sobre a determinação da alienação da carteira da Gocare Planos de Saúde Ltda.
+- [RO 3195/2026](ans/09-resolucoes-operacionais/2026/RO-3195-2026.md) — Vigente — Dispõe sobre a instauração do regime de direção fiscal na operadora Gocare Planos de Saúde Ltda.
+- [RO 3194/2026](ans/09-resolucoes-operacionais/2026/RO-3194-2026.md) — Vigente — Dispõe sobre a comercialização de planos ou produtos da operadora Infinity Saúde Suplementar Ltda.
+- [RO 3193/2026](ans/09-resolucoes-operacionais/2026/RO-3193-2026.md) — Vigente — Dispõe sobre a concessão da portabilidade especial de carências aos beneficiários da operadora Sociedade Benecap de Assistência à Saúde, Registro ANS nº 41.589-8.
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 10.741, de 1º de outubro de 2003 — Estatuto da Pessoa Idosa](leis/06-legislacao-correlata/lei-10741-2003.md)
+
 ## 15/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
