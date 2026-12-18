@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 18/12/2026
+
+### Novos atos da ANS (1)
+
+- [RA 91/2026](ans/14-resolucoes-administrativas/RA-0091-2026.md) — Vigente — Dispõe sobre a constituição do Comitê Técnico Contábil da Agência Nacional de Saúde Suplementar.
+
 ## 16/12/2026
 
 ### Novos atos da ANS (4)

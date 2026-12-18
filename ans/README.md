@@ -17,9 +17,9 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Portarias](11-portarias/README.md) | 47 | 46 |
 | [Despachos](12-despachos/README.md) | 5 | 5 |
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
-| [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 90 | 33 |
+| [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 91 | 34 |
 | [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 1 |
-| **Total** | **4721** | **3774** |
+| **Total** | **4722** | **3775** |
 
 Anexos baixados: **546** arquivos.
 
@@ -59,7 +59,7 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 
 Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de operadoras específicas, estão na [pasta própria](09-resolucoes-operacionais/README.md)).
 
-<details><summary><b>Administração e Gestão da ANS</b> (50 atos vigentes)</summary>
+<details><summary><b>Administração e Gestão da ANS</b> (51 atos vigentes)</summary>
 
 - [RA 34/2010](14-resolucoes-administrativas/RA-0034-2010.md) — __ — Estabelece padronização para os procedimentos e processos disciplinares da Corregedoria da Agência Nacional de Saúde Suplementar - ANS.
 - [RA 77/2022](14-resolucoes-administrativas/RA-0077-2022.md) — _Avaliação de Desempenho_ — Estabelece as normas e procedimentos das avaliações de desempenho individual dos contratados temporários, no âmbito da Agência Nacional de S…
@@ -102,6 +102,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [IN-PROGE 1/2025](02-instrucoes-normativas/IN-PROGE-0001-2025.md) — _Transparência_ — Dispõe sobre a tramitação dos processos no âmbito da Gerência de Consultoria Normativa - GECOS
 - [IN-PROGE 1/2022](02-instrucoes-normativas/IN-PROGE-0001-2022.md) — _Transparência_ — Dispõe sobre os critérios e procedimentos para o exercício das atividades de consultoria e assessoramento jurídicos das Gerências de Consult…
 - [RA 89/2026](14-resolucoes-administrativas/RA-0089-2026.md) — _Transparência_ — Dispõe sobre a instauração, a organização e o processamento da Tomada de Contas Especial - TCE no âmbito da ANS, bem como o seu encaminhamen…
+- [RA 91/2026](14-resolucoes-administrativas/RA-0091-2026.md) — _Transparência_ — Dispõe sobre a constituição do Comitê Técnico Contábil da Agência Nacional de Saúde Suplementar.
 - [RA 86/2024](14-resolucoes-administrativas/RA-0086-2024.md) — _Transparência_ — Dispõe sobre a autorização para reprodução e utilização de sigla, logotipo e slogan da Agência Nacional de Saúde Suplementar – ANS.
 - [RA 75/2022](14-resolucoes-administrativas/RA-0075-2022.md) — _Transparência_ — Revoga expressamente atos com conteúdo normativo já tacitamente revogados, cujos efeitos tenham se exaurido no tempo ou cuja necessidade ou …
 - [RA 65/2016](14-resolucoes-administrativas/RA-0065-2016.md) — _Transparência_ — Dispõe sobre as normas e os procedimentos necessários aos trabalhos da Ouvidoria - OUVID.
