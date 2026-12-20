@@ -4,7 +4,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 
 | Categoria | Atos | Vigentes |
 | --- | ---: | ---: |
-| [Resoluções Normativas (RN)](01-resolucoes-normativas/README.md) | 703 | 266 |
+| [Resoluções Normativas (RN)](01-resolucoes-normativas/README.md) | 703 | 267 |
 | [Instruções Normativas (IN)](02-instrucoes-normativas/README.md) | 272 | 42 |
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](04-resolucoes-consu/README.md) | 26 | 8 |
@@ -18,7 +18,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Despachos](12-despachos/README.md) | 5 | 5 |
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
 | [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 91 | 34 |
-| [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 1 |
+| [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 0 |
 | **Total** | **4722** | **3775** |
 
 Anexos baixados: **546** arquivos.
@@ -32,6 +32,7 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 | [RN 465/2021](01-resolucoes-normativas/RN-0465-2021.md) | Vigente | 89 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RN 465/2021](01-resolucoes-normativas/RN-0465-2021-0225.md) | Vigente | 88 | Atualiza o Rol de Procedimentos e Eventos em Saúde que estabelece a cobertura assistencial obrigatória a ser garantida nos planos privados de assistência à saúd… |
 | [RR 1/2017](06-resolucoes-regimentais/RR-0001-2017.md) | Revogada | 19 | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, e dá outras providências. |
+| [RN 197/2009](01-resolucoes-normativas/RN-0197-2009.md) | Vigente | 15 | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências. |
 | [RN 85/2004](01-resolucoes-normativas/RN-0085-2004.md) | Revogada | 13 | Dispõe sobre a concessão de Autorização de funcionamento das Operadoras de Planos de Assistência à Saúde, e dá outras providências. |
 | [IN-DIPRO 23/2009](02-instrucoes-normativas/IN-DIPRO-0023-2009.md) | Revogada | 10 | Dispõe sobre os procedimentos do Registro de Produtos, previstos na Resolução Normativa - RN nº 85, de 7 de dezembro de 2004, e revoga as Instruções Normativas … |
 | [RN 124/2006](01-resolucoes-normativas/RN-0124-2006.md) | Revogada | 6 | Dispõe sobre a aplicação de penalidades para as infrações à legislação dos planos privados de assistência à saúde. |
@@ -41,19 +42,18 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 | [RN 489/2022](01-resolucoes-normativas/RN-0489-2022.md) | Vigente | 5 | Dispõe sobre a aplicação de penalidades para as infrações à legislação dos planos privados de assistência à saúde. |
 | [RN 137/2006](01-resolucoes-normativas/RN-0137-2006.md) | Vigente | 4 | Dispõe sobre as entidades de autogestão no âmbito do sistema de saúde suplementar. |
 | [RN 173/2008](01-resolucoes-normativas/RN-0173-2008.md) | Vigente | 4 | Dispõe sobre a versão XML (Extensible Markup Language) do Documento de Informações Periódicas das Operadoras de Planos de Assistência à Saúde - DIOPS/ANS. (Reda… |
-| [RN 197/2009](01-resolucoes-normativas/RN-0197-2009.md) | Revogada | 4 | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências. |
 | [RN 307/2012](01-resolucoes-normativas/RN-0307-2012.md) | Revogada | 4 | Dispõe sobre os procedimentos de adequação econômico-financeira das operadoras de planos privados de assistência à saúde de que trata a alínea "e" do inciso XLI… |
 | [RN 364/2014](01-resolucoes-normativas/RN-0364-2014.md) | Vigente | 4 | Dispõe sobre a definição de índice de reajuste pela Agência Nacional de Saúde Suplementar - ANS - a ser aplicado pelas operadoras de planos de assistência à saú… |
 | [RN 585/2023](01-resolucoes-normativas/RN-0585-2023.md) | Vigente | 4 | Dispõe sobre os critérios para as alterações na rede assistencial hospitalar no que se refere à substituição de entidade hospitalar e redimensionamento de rede … |
 | [RDC 95/2002](03-resolucoes-diretoria-colegiada/RDC-0095-2002.md) | Vigente | 4 | Altera o Regimento Interno da ANS. |
 | [RA 36/2010](14-resolucoes-administrativas/RA-0036-2010.md) | Revogada | 4 | Estabelece as normas e procedimentos das avaliações de desempenho individual e institucional, para fins de pagamento da Gratificação de Desempenho de Atividade … |
+| [RN 48/2003](01-resolucoes-normativas/RN-0048-2003.md) | Vigente | 3 | Dispõe sobre o processo administrativo para apuração de infrações e aplicação de sanções no âmbito da Agência Nacional de Saúde Suplementar. |
 | [RN 159/2007](01-resolucoes-normativas/RN-0159-2007.md) | Revogada | 3 | Dispõe sobre aceitação, registro, vinculação, custódia, movimentação e diversificação dos ativos garantidores das operadoras e do mantenedor de entidade de auto… |
 | [RN 190/2009](01-resolucoes-normativas/RN-0190-2009.md) | Revogada | 3 | Dispõe sobre a criação obrigatória de portal corporativo na Internet pelas operadoras de planos privados de assistência à saúde, sobre a designação de profissio… |
 | [RN 206/2009](01-resolucoes-normativas/RN-0206-2009.md) | Revogada | 3 | Dispõe sobre a alteração na contabilização das contraprestações e prêmios das operações de planos de assistência à saúde na modalidade de preço pré-estabelecido… |
 | [RN 227/2010](01-resolucoes-normativas/RN-0227-2010.md) | Revogada | 3 | Dispõe sobre a constituição, vinculação e custódia dos ativos garantidores das Provisões Técnicas, especialmente da Provisão de Eventos / Sinistros a Liquidar e… |
 | [RN 237/2010](01-resolucoes-normativas/RN-0237-2010.md) | Revogada | 3 | Dispõe sobre o Regimento Interno da Câmara de Saúde Suplementar. |
 | [RN 254/2011](01-resolucoes-normativas/RN-0254-2011.md) | Revogada | 3 | Dispõe sobre a adaptação e migração para os contratos celebrados até 1º de janeiro de 1999 e altera as Resoluções Normativas nº 63, de 22 de dezembro de 2003, q… |
-| [RN 259/2011](01-resolucoes-normativas/RN-0259-2011.md) | Revogada | 3 | Dispõe sobre a garantia de atendimento dos beneficiários de plano privado de assistência à saúde e altera a Instrução Normativa – IN nº 23, de 1º de dezembro de… |
 
 ## Atos por tema
 
@@ -115,7 +115,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 
 </details>
 
-<details><summary><b>Agência Nacional de Saúde Suplementar</b> (22 atos vigentes)</summary>
+<details><summary><b>Agência Nacional de Saúde Suplementar</b> (23 atos vigentes)</summary>
 
 - [CONSU 2/2002](04-resolucoes-consu/CONSU-0002-2002.md) — __ — Aprova o Contrato de Gestão a ser celebrado entre o Ministério da Saúde e a Agência Nacional de Saúde Suplementar – ANS .
 - [CONSU 2/2000](04-resolucoes-consu/CONSU-0002-2000.md) — __ — Aprova o Contrato de Gestão a ser celebrado entre o Ministério da Saúde e a ANS.
@@ -137,18 +137,20 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RN 139/2006](01-resolucoes-normativas/RN-0139-2006.md) — _Qualidade na Saúde Suplementar_ — Institui o Programa de Qualificação da Saúde Suplementar.
 - [CONSU 1/1998](04-resolucoes-consu/CONSU-0001-1998.md) — _Regimento Interno_ — Regimento Interno do CONSU.
 - [RDC 95/2002](03-resolucoes-diretoria-colegiada/RDC-0095-2002.md) — _Regimento Interno_ — Altera o Regimento Interno da ANS.
+- [RN 197/2009](01-resolucoes-normativas/RN-0197-2009.md) — _Regimento Interno_ — Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências.
 - [RN 198/2009](01-resolucoes-normativas/RN-0198-2009.md) — _Regimento Interno_ — Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS.
 - [RN 77/2004](01-resolucoes-normativas/RN-0077-2004.md) — _Regimento Interno_ — Define o Diretor responsável pela Diretoria de Gestão
 
 </details>
 
-<details><summary><b>Fiscalização</b> (8 atos vigentes)</summary>
+<details><summary><b>Fiscalização</b> (9 atos vigentes)</summary>
 
 - [IN 32/2023](02-instrucoes-normativas/IN-0032-2023.md) — _Ações de Fiscalização_ — Altera a Instrução Normativa ANS nº 1, de 30 de março de 2022, que regulamenta a Resolução Normativa nº 483, de 29, de março de 2022 no que …
 - [IN 12/2022](02-instrucoes-normativas/IN-0012-2022.md) — _Ações de Fiscalização_ — Regulamenta o tratamento dispensado às reclamações, solicitações de providências ou petições assemelhadas, doravante denominadas demandas, q…
 - [IN-DIFIS 12/2016](02-instrucoes-normativas/IN-DIFIS-0012-2016.md) — _Ações de Fiscalização_ — Dispõe sobre o conceito e os procedimentos a serem observados na emissão de Entendimento DIFIS, instrumento oficial da Diretoria de Fiscaliz…
 - [RN 657/2025](01-resolucoes-normativas/RN-0657-2025.md) — _Ações de Fiscalização_ — Altera a Resolução Normativa nº 483, de 29 de março de 2022, que dispõe sobre os procedimentos adotados pela Agência Nacional de Saúde Suple…
 - [RN 483/2022](01-resolucoes-normativas/RN-0483-2022.md) — _Ações de Fiscalização_ — Dispõe sobre os procedimentos adotados pela Agência Nacional de Saúde Suplementar - ANS para a estruturação e realização de suas ações fisca…
+- [RN 48/2003](01-resolucoes-normativas/RN-0048-2003.md) — _Processo Administrativo Sancionador_ — Dispõe sobre o processo administrativo para apuração de infrações e aplicação de sanções no âmbito da Agência Nacional de Saúde Suplementar.
 - [RN 489/2022](01-resolucoes-normativas/RN-0489-2022.md) — _Sanções Aplicáveis_ — Dispõe sobre a aplicação de penalidades para as infrações à legislação dos planos privados de assistência à saúde.
 - [Sumula 4/2003](05-sumulas-normativas/Sumula-0004-2003.md) — _Sanções Aplicáveis_ — A qualquer tempo, em sede recursal ou não, independentemente da intempestividade de eventual recurso interposto, poderá a Diretoria Colegiad…
 - [RN 372/2015](01-resolucoes-normativas/RN-0372-2015.md) — _Termo de Compromisso de Ajuste de Conduta_ — Dispõe sobre a celebração do Termo de Compromisso de Ajuste de Conduta - TCAC previsto no artigo 29 da Lei nº 9.656, de 03 de junho de 1998.
@@ -251,9 +253,8 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 
 </details>
 
-<details><summary><b>Operadoras - Ressarcimento ao SUS</b> (6 atos vigentes)</summary>
+<details><summary><b>Operadoras - Ressarcimento ao SUS</b> (5 atos vigentes)</summary>
 
-- [RE-DIDES 1/2000](15-resolucoes-especiais/RE-DIDES-0001-2000.md) — __ — Procedimentos de ressarcimento ao SUS.
 - [IN 26/2022](02-instrucoes-normativas/IN-0026-2022.md) — _Procedimento Administrativo de Ressarcimento ao SUS_ — Dispõe sobre o protocolo eletrônico de impugnações e recursos de processos administrativos híbridos de ressarcimento ao SUS, previsto no art…
 - [RN 502/2022](01-resolucoes-normativas/RN-0502-2022.md) — _Procedimento Administrativo de Ressarcimento ao SUS_ — Dispõe sobre os procedimentos administrativos físico e híbrido de ressarcimento ao SUS, previsto no art. 32 da Lei n° 9.656, de 3 de junho d…
 - [RN 504/2022](01-resolucoes-normativas/RN-0504-2022.md) — _Procedimento Administrativo de Ressarcimento ao SUS_ — Dispõe sobre o Índice de Valoração do Ressarcimento - IVR.

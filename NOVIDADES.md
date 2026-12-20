@@ -2,6 +2,17 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 20/12/2026
+
+### Atos da ANS atualizados (4)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RN 197/2009](ans/01-resolucoes-normativas/RN-0197-2009.md) — Vigente — Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências.
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-IV.md) — Revogada — RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS
+- [RN 48/2003](ans/01-resolucoes-normativas/RN-0048-2003.md) — Vigente — Dispõe sobre o processo administrativo para apuração de infrações e aplicação de sanções no âmbito da Agência Nacional de Saúde Suplementar.
+- [RE-DIDES 1/2000](ans/15-resolucoes-especiais/RE-DIDES-0001-2000.md) — Revogada — Procedimentos de ressarcimento ao SUS.
+
 ## 18/12/2026
 
 ### Novos atos da ANS (1)

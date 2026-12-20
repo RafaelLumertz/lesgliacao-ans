@@ -1,6 +1,6 @@
 # Resoluções Normativas (RN)
 
-703 atos (266 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
+703 atos (267 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
 
 | Ato | DOU | Situação | Ementa |
 | --- | --- | --- | --- |
@@ -355,12 +355,12 @@
 | [RN 100/2014](RN-0100-2014-anexo-IV.md) | 06/06/2005 | Vigente | RN Nº 100 - ANEXO IV - CONDIÇÕES GERAIS PARA A CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS OPERADORAS COM REGISTRO PROVISÓRIO |
 | [RN 100/2014](RN-0100-2014-anexo-III.md) | 06/06/2005 | Vigente | RN Nº 100 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 100/2014](RN-0100-2014-anexo-I.md) | 03/06/2005 | Vigente | RN Nº 100 - ANEXO I - CONDIÇÕES GERAIS PARA CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS PESSOAS JURÍDICAS PRETENDENTES |
+| [RN 85/2014](RN-0085-2014-anexo-IV.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 85/2014](RN-0085-2014-anexo-III.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS |
 | [RN 85/2014](RN-0085-2014-anexo-I.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 85/2014](RN-0085-2014.md) | 09/12/2004 | Revogada | RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS |
 | [RN 85/2014](RN-0085-2014-anexo-V.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO V - DECLARAÇÃO DE SUFICIÊNCIA DA REDE DE SERVIÇOS |
 | [RN 85/2014](RN-0085-2014-anexo-II.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO II – DO REGISTRO DE PRODUTO |
-| [RN 85/2014](RN-0085-2014-anexo-IV.md) | 09/12/2004 | Vigente | RN Nº 85 - ANEXO IV - CONDIÇÕES GERAIS PARA A CONCESSÃO DA AUTORIZAÇÃO DE FUNCIONAMENTO ÀS OPERADORAS COM REGISTRO PROVISÓRIO |
 | [RN 344/2013](RN-0344-2013.md) | 23/12/2013 | Revogada | Altera a Resolução Normativa – RN nº 290, de 27 de fevereiro de 2012, que dispõe sobre o Plano de Contas Padrão da ANS para as operadoras de planos de assistência à saúde. |
 | [RN 343/2013](RN-0343-2013.md) | 19/12/2013 | Revogada | Regulamenta a forma de processamento das demandas de reclamação; o procedimento de Notificação de Intermediação Preliminar - NIP; altera a Resolução Normativa - RN nº 48, de 19 de setembro de 2003; e revoga a RN nº 226, … |
 | [RN 342/2013](RN-0342-2013.md) | 06/12/2013 | Revogada | Altera o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, instituído pela Resolução Normativa - RN nº 197, de 16 de julho de 2009, e a RN nº 198, de 16 de julho de 2009, que define o quadro de cargos com… |
@@ -510,7 +510,7 @@
 | [RN 200/2009](RN-0200-2009.md) | 17/08/2009 | Revogada | Altera as Resoluções Normativas nos 195, de 14 de julho de 2009 e 162, de 17 de outubro de 2007. |
 | [RN 199/2009](RN-0199-2009.md) | 10/08/2009 | Revogada | Dispõe sobre o plano de recuperação e revoga a Resolução da Diretoria Colegiada – RDC nº 22, de 30 de maio de 2000. |
 | [RN 198/2009](RN-0198-2009.md) | 17/07/2009 | Vigente | Define o quadro demonstrativo de cargos comissionados e cargos comissionados técnicos da Agência Nacional de Saúde Suplementar - ANS. |
-| [RN 197/2009](RN-0197-2009.md) | 17/07/2009 | Revogada | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências. |
+| [RN 197/2009](RN-0197-2009.md) | 17/07/2009 | Vigente | Institui o Regimento Interno da Agência Nacional de Saúde Suplementar – ANS, e dá outras providências. |
 | [RN 196/2009](RN-0196-2009.md) | 15/07/2009 | Revogada | Dispõe sobre a Administradora de Benefícios. |
 | [RN 195/2009](RN-0195-2009.md) | 15/07/2009 | Revogada | Dispõe sobre a classificação e características dos planos privados de assistência à saúde, regulamenta a sua contratação, institui a orientação para contratação de planos privados de assistência à saúde e dá outras provi… |
 | [RN 194/2009](RN-0194-2009.md) | 13/07/2009 | Vigente | Dispõe sobre a regulamentação da opção de contratação de plano privado de assistência à saúde de escolha dos beneficiários da Aviccena Assistência Médica Ltda, .sem a exigência de novos períodos de carência, em cumprimen… |
@@ -659,7 +659,7 @@
 | [RN 51/2003](RN-0051-2003.md) | 18/11/2003 | Revogada | Altera o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, e altera o Anexo I da Resolução RN N.º 38, de 28 de maio de 2003. |
 | [RN 50/2003](RN-0050-2003.md) | 04/11/2003 | Revogada | Acrescenta inciso no art. 4º da Resolução - RDC nº 24, de 13 de junho de 2000, para estabelecer penalidade para infração às normas que regulamentam a relação das operadoras de planos de saúde com os prestadores de serviç… |
 | [RN 49/2003](RN-0049-2003.md) | 04/11/2003 | Revogada | Acrescenta parágrafo único no art. 3º da Resolução - RN nº 42, de 04 de julho de 2003,estabelecendo prazo para aditivo contratual que complemente a obrigatória qualificação específica de entidade hospitalar. |
-| [RN 48/2003](RN-0048-2003.md) | 23/09/2003 | Revogada | Dispõe sobre o processo administrativo para apuração de infrações e aplicação de sanções no âmbito da Agência Nacional de Saúde Suplementar. |
+| [RN 48/2003](RN-0048-2003.md) | 23/09/2003 | Vigente | Dispõe sobre o processo administrativo para apuração de infrações e aplicação de sanções no âmbito da Agência Nacional de Saúde Suplementar. |
 | [RN 47/2003](RN-0047-2003.md) | 15/09/2003 | Revogada | Aprova o Programa Transmissor de Arquivos - PTA entre Operadoras de planos privados de assistência à saúde e a Agência Nacional de Saúde Suplementar - ANS para transmissão dos arquivos da base de dados econômico-financei… |
 | [RN 46/2003](RN-0046-2003.md) | 08/09/2003 | Revogada | Dispõe sobre a consolidação dos créditos decorrentes das multas administrativas pecuniárias aplicadas pela ANS. |
 | [RN 45/2003](RN-0045-2003.md) | 28/07/2003 | Revogada | Dispõe sobre a prorrogação do prazo previsto na alínea "d" das Observações Adicionais ao item 2.1 e a faculdade de utilização de algumas alíneas dos Registros Auxiliares constantes do item 6, do Capítulo I - Normas Básic… |

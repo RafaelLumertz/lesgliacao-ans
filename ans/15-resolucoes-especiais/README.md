@@ -1,6 +1,6 @@
 # Resoluções Especiais
 
-22 atos (1 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
+22 atos (0 vigentes). Ordenados do mais recente para o mais antigo. Clique no número para abrir o texto integral, anexos e histórico.
 
 | Ato | DOU | Situação | Ementa |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | [RE-DIPRO 1/2000](RE-DIPRO-0001-2000.md) | 03/05/2000 | Revogada | Operadoras devem prestar informações à ANS para alteração ou ratificação dos registros provisórios. Retificada. |
 | [RE-DIDES 3/2000](RE-DIDES-0003-2000.md) | 27/04/2000 | Revogada | Procedimentos de ressarcimento ao SUS, com base no processamento das AIH. |
 | [RE-DIDES 2/2000](RE-DIDES-0002-2000.md) | 05/04/2000 | Revogada | Procedimentos de ressarcimento ao SUS, baseados no processo das AIH. |
-| [RE-DIDES 1/2000](RE-DIDES-0001-2000.md) | 04/04/2000 | Vigente | Procedimentos de ressarcimento ao SUS. |
+| [RE-DIDES 1/2000](RE-DIDES-0001-2000.md) | 04/04/2000 | Revogada | Procedimentos de ressarcimento ao SUS. |

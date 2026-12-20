@@ -1,18 +1,21 @@
                                                             GGEOP - Gerência Geral de          GEMOP - Gerência de
                                                             Estrutura e Operação dos         Estrutura, Manutenção e
                                                                     Produtos                  Operação dos Produtos
+
+
+
 DIPRO - Diretoria de Normas e
-  Habilitação dos Produtos
-
-
-
-
                                                             GEDIT - Gerência de Direção
                                                                       Técnica
                                                                                                 GEAS - Gerência de
                                 DIRAD/DIPRO - Diretoria                                         Assistência à Saúde
                                 Adjunta da Diretoria de
                                       Produtos              GGRAS - Gerência Geral de
+
+
+
+
+  Habilitação dos Produtos
                                                              Regulação Assistencial
                                                                                               GMOA - Gerência de
                                                                                             Monitoramento Assistencial
