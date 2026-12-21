@@ -9,7 +9,7 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Resoluções de Diretoria Colegiada (RDC) — 2000 a 2002](03-resolucoes-diretoria-colegiada/README.md) | 95 | 38 |
 | [Resoluções do CONSU — 1998 a 2000](04-resolucoes-consu/README.md) | 26 | 8 |
 | [Súmulas Normativas](05-sumulas-normativas/README.md) | 32 | 19 |
-| [Resoluções Regimentais (RR)](06-resolucoes-regimentais/README.md) | 40 | 20 |
+| [Resoluções Regimentais (RR)](06-resolucoes-regimentais/README.md) | 41 | 21 |
 | [Pareceres da PROGE](07-pareceres-proge/README.md) | 19 | 19 |
 | [Entendimentos da DIFIS](08-entendimentos-difis/README.md) | 13 | 12 |
 | [Resoluções Operacionais (RO) — operadoras específicas](09-resolucoes-operacionais/README.md) | 3189 | 3160 |
@@ -19,9 +19,9 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
 | [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 91 | 34 |
 | [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 0 |
-| **Total** | **4722** | **3775** |
+| **Total** | **4723** | **3776** |
 
-Anexos baixados: **546** arquivos.
+Anexos baixados: **547** arquivos.
 
 ## Atos com mais alterações
 
@@ -59,7 +59,7 @@ Normas que mais receberam alterações ao longo do tempo (bom ponto de partida p
 
 Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de operadoras específicas, estão na [pasta própria](09-resolucoes-operacionais/README.md)).
 
-<details><summary><b>Administração e Gestão da ANS</b> (51 atos vigentes)</summary>
+<details><summary><b>Administração e Gestão da ANS</b> (52 atos vigentes)</summary>
 
 - [RA 34/2010](14-resolucoes-administrativas/RA-0034-2010.md) — __ — Estabelece padronização para os procedimentos e processos disciplinares da Corregedoria da Agência Nacional de Saúde Suplementar - ANS.
 - [RA 77/2022](14-resolucoes-administrativas/RA-0077-2022.md) — _Avaliação de Desempenho_ — Estabelece as normas e procedimentos das avaliações de desempenho individual dos contratados temporários, no âmbito da Agência Nacional de S…
@@ -90,6 +90,7 @@ Atos vigentes de caráter geral (as Resoluções Operacionais, que tratam de ope
 - [RR 38/2026](06-resolucoes-regimentais/RR-0038-2026.md) — _Regimento Interno_ — Altera os Anexos I e I-d da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Nacional d…
 - [RR 39/2026](06-resolucoes-regimentais/RR-0039-2026.md) — _Regimento Interno_ — Altera a Resolução Regimental nº 21, de 26 de janeiro de 26 de janeiro de 2022 (Regimento Interno da Agência Nacional de Saúde Suplementar –…
 - [RR 40/2026](06-resolucoes-regimentais/RR-0040-2026.md) — _Regimento Interno_ — Altera o texto principal, o Anexo I, Anexo I-d, Anexo I-e Anexo I-f, e Anexo I-h, todos da Resolução Regimental nº 21, de 26 de janeiro de 2…
+- [RR 41/2026](06-resolucoes-regimentais/RR-0041-2026.md) — _Regimento Interno_ — Altera o Anexo I, substitui o Anexo I-b da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agê…
 - [RR 21/2022](06-resolucoes-regimentais/RR-0021-2022.md) — _Regimento Interno_ — Dispõe sobre o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS - Processo nº 33910.004161/2021-00
 - [RR-CEANS 1/2021](06-resolucoes-regimentais/RR-CEANS-0001-2021.md) — _Regimento Interno_ — Dispõe sobre o Regimento Interno da Comissão de Ética da ANS – CEANS.
 - [RA 79/2022](14-resolucoes-administrativas/RA-0079-2022.md) — _Remoção de servidores da ANS_ — Dispõe sobre a remoção, com ou sem mudança de Município, dos servidores integrantes do quadro de pessoal da Agência Nacional de Saúde Suplem…

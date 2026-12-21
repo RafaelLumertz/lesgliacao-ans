@@ -2,6 +2,16 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 21/12/2026
+
+### Novos atos da ANS (1)
+
+- [RR 41/2026](ans/06-resolucoes-regimentais/RR-0041-2026.md) — Vigente — Altera o Anexo I, substitui o Anexo I-b da Resolução Regimental nº 21, de 26 de janeiro de 2022, que dispõe sobre o Regimento Interno da Agência Nacional de Saúde Suplementar - ANS, na parte referente
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados (LGPD)](leis/06-legislacao-correlata/lei-13709-2018.md)
+
 ## 20/12/2026
 
 ### Atos da ANS atualizados (4)
