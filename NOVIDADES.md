@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 23/12/2026
+
+### Novos atos da ANS (1)
+
+- [RO 3202/2026](ans/09-resolucoes-operacionais/2026/RO-3202-2026.md) — Vigente — Dispõe sobre a instauração do regime especial de Direção Técnica na operadora GOCARE PLANOS DE SAUDE LTDA.
+
 ## 21/12/2026
 
 ### Novos atos da ANS (1)

@@ -12,14 +12,14 @@ Coletados do [Portal de Legislação da ANS](https://componentes-portal.ans.gov.
 | [Resoluções Regimentais (RR)](06-resolucoes-regimentais/README.md) | 41 | 21 |
 | [Pareceres da PROGE](07-pareceres-proge/README.md) | 19 | 19 |
 | [Entendimentos da DIFIS](08-entendimentos-difis/README.md) | 13 | 12 |
-| [Resoluções Operacionais (RO) — operadoras específicas](09-resolucoes-operacionais/README.md) | 3189 | 3160 |
+| [Resoluções Operacionais (RO) — operadoras específicas](09-resolucoes-operacionais/README.md) | 3190 | 3161 |
 | [Comunicados](10-comunicados/README.md) | 102 | 102 |
 | [Portarias](11-portarias/README.md) | 47 | 46 |
 | [Despachos](12-despachos/README.md) | 5 | 5 |
 | [Instruções de Serviço](13-instrucoes-de-servico/README.md) | 66 | 3 |
 | [Resoluções Administrativas](14-resolucoes-administrativas/README.md) | 91 | 34 |
 | [Resoluções Especiais](15-resolucoes-especiais/README.md) | 22 | 0 |
-| **Total** | **4723** | **3776** |
+| **Total** | **4724** | **3777** |
 
 Anexos baixados: **547** arquivos.
 
