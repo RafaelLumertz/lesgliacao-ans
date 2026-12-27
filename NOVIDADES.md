@@ -2,6 +2,14 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 27/12/2026
+
+### Atos da ANS atualizados (1)
+
+Situação alterada ou novas alterações/revogações registradas.
+
+- [RN 85/2014](ans/01-resolucoes-normativas/RN-0085-2014-anexo-II.md) — Revogada — RN Nº 85 - ANEXO III – DO PLANO DE NEGÓCIOS
+
 ## 23/12/2026
 
 ### Novos atos da ANS (1)
