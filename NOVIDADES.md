@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 28/12/2026
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente (art. 12: acompanhante em internação)](leis/10-assistencia-coberturas-direitos/lei-8069-1990.md)
+
 ## 27/12/2026
 
 ### Atos da ANS atualizados (1)
