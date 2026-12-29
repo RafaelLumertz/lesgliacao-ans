@@ -2,6 +2,12 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 29/12/2026
+
+### Leis com texto atualizado no Planalto (1)
+
+- [Lei nº 13.146, de 6 de julho de 2015 — Estatuto da Pessoa com Deficiência](leis/06-legislacao-correlata/lei-13146-2015.md)
+
 ## 28/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
