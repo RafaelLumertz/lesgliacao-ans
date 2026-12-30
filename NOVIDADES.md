@@ -2,6 +2,14 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 30/12/2026
+
+### Leis com texto atualizado no Planalto (3)
+
+- [Lei nº 10.741, de 1º de outubro de 2003 — Estatuto da Pessoa Idosa](leis/06-legislacao-correlata/lei-10741-2003.md)
+- [Lei nº 13.146, de 6 de julho de 2015 — Estatuto da Pessoa com Deficiência](leis/06-legislacao-correlata/lei-13146-2015.md)
+- [Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente (art. 12: acompanhante em internação)](leis/10-assistencia-coberturas-direitos/lei-8069-1990.md)
+
 ## 29/12/2026
 
 ### Leis com texto atualizado no Planalto (1)
