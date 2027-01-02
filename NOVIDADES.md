@@ -2,6 +2,14 @@
 
 Registro automático das atualizações do acervo (mais recentes primeiro).
 
+## 02/01/2027
+
+### Leis com texto atualizado no Planalto (3)
+
+- [Constituição da República Federativa do Brasil de 1988 — arts. 196 a 200 (saúde; assistência à saúde livre à iniciativa privada), 170 e 174 (ordem econômica e regulação)](leis/00-constituicao/constituicao-federal-1988.md)
+- [Lei nº 9.718, de 27 de novembro de 1998 — PIS/Cofins; art. 3º, § 9º (deduções específicas das operadoras de planos de saúde)](leis/07-tributacao/lei-9718-1998.md)
+- [Lei nº 10.637, de 30 de dezembro de 2002 — PIS/Pasep não cumulativo](leis/07-tributacao/lei-10637-2002.md)
+
 ## 30/12/2026
 
 ### Leis com texto atualizado no Planalto (3)
